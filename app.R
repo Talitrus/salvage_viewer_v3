@@ -316,10 +316,14 @@ load_cfs_data <- function(water_year, pbt_summary, data_dir = "data") {
     mutate(
       ID = as.character(ID),
       ForkLength = suppressWarnings(as.numeric(ForkLength)),
-      SampleDate = lubridate::parse_date_time(
-        SampleDateTime,
-        orders = c("ymd HM", "ymd HMS", "mdy HM", "mdy HMS", "ymd", "mdy"),
-        tz = APP_TZ
+      SampleDate = lubridate::force_tz(
+        lubridate::parse_date_time(
+          SampleDateTime,
+          orders = c("ymd HM", "ymd HMS", "mdy HM", "mdy HMS", "ymd", "mdy"),
+          tz = "UTC"
+        ),
+        tzone = APP_TZ,
+        roll_dst = "post"
       ),
       Genetic_Assignment = case_when(
         Genetic_Assignment == "sacfall" ~ "Fall",

@@ -1,0 +1,1117 @@
+CVTA_ID,SampleDateTime,ForkLength,JulianDay,repunit,rosa_classification,Genetic_Assignment,Spring_Pop_Assignment,Facility,LAD_Race,Sherlock_Assignment
+C245197CVP,2024-11-19 14:00,139,142,,Late,Fall,,CVP,Late Fall,Fall / Late Fall
+C245198CVP,2024-11-30 08:00,153,153,,Late,Fall,,CVP,Late Fall,Fall / Late Fall
+C245199CVP,2024-12-01 10:00,170,154,,Late,Late Fall,,CVP,Fall,Fall / Late Fall
+C245203CVP,2024-12-04 02:00,150,157,,Unknown,Fall,,CVP,Late Fall,Fall / Late Fall
+C245204CVP,2024-12-04 04:00,161,157,,Late,Late Fall,,CVP,Late Fall,Fall / Late Fall
+C245205CVP,2024-12-04 04:00,151,157,,Late,Fall,,CVP,Late Fall,Fall / Late Fall
+C245210CVP,2024-12-04 12:00,138,157,,Unknown,Fall,,CVP,Late Fall,Fall / Late Fall
+C245211CVP,2024-12-04 12:00,150,157,,Late,Late Fall,,CVP,Late Fall,Fall / Late Fall
+C245213CVP,2024-12-05 08:00,170,158,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C245215CVP,2024-12-05 18:00,136,158,,Late,Late Fall,,CVP,Late Fall,Fall / Late Fall
+C245216CVP,2024-12-05 22:00,145,158,,Late,Late Fall,,CVP,Late Fall,Fall / Late Fall
+C245217CVP,2024-12-05 23:59,149,158,,Late,Late Fall,,CVP,Late Fall,Fall / Late Fall
+C245218CVP,2024-12-05 23:59,177,158,,Late,Late Fall,,CVP,Fall,Fall / Late Fall
+C245221CVP,2024-12-07 14:00,123,160,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C245226CVP,2024-12-17 10:00,118,170,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250001CVP,2025-01-02 20:00,134,187,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250002CVP,2025-01-16 16:00,92,201,,Early,Winter,,CVP,Winter,Winter
+C250001SWP,2025-01-19 07:00,171,204,,Unknown,Fall,,SWP,Winter,Fall / Late Fall
+C259000SWP,2025-01-20 16:30,188,205,,,,,SWP,Late Fall,Fall / Late Fall
+C250082SWP,2025-02-05 11:00,177,219,,Late,Fall,,SWP,Winter,Fall / Late Fall
+C250003CVP,2025-02-08 10:00,118,224,,Early,Winter,,CVP,Winter,Winter
+C250005CVP,2025-02-18 18:00,37,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250007CVP,2025-02-18 18:00,33,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250004CVP,2025-02-18 18:00,36,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250006CVP,2025-02-18 18:00,37,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250014CVP,2025-02-18 20:00,42,234,,Intermediate,Fall,,CVP,Fall,Referred to GTseq: heterozygote
+C250010CVP,2025-02-18 20:00,37,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250020CVP,2025-02-18 20:00,37,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250021CVP,2025-02-18 20:00,39,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250018CVP,2025-02-18 20:00,37,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250011CVP,2025-02-18 20:00,36,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250012CVP,2025-02-18 20:00,40,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250008CVP,2025-02-18 20:00,35,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250017CVP,2025-02-18 20:00,39,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250013CVP,2025-02-18 20:00,36,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250009CVP,2025-02-18 20:00,36,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250015CVP,2025-02-18 20:00,38,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250016CVP,2025-02-18 20:00,38,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250019CVP,2025-02-18 20:00,38,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250022CVP,2025-02-18 22:00,38,234,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250023CVP,2025-02-19 04:00,36,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250024CVP,2025-02-19 04:00,36,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250025CVP,2025-02-19 04:00,35,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250028CVP,2025-02-19 06:00,36,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250026CVP,2025-02-19 06:00,35,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250027CVP,2025-02-19 06:00,35,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250031CVP,2025-02-19 08:00,38,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250029CVP,2025-02-19 08:00,37,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250030CVP,2025-02-19 08:00,37,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250083SWP,2025-02-19 15:00,157,235,,Late,Fall,,SWP,Winter,Fall / Late Fall
+C250032CVP,2025-02-19 18:00,37,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250034CVP,2025-02-19 18:00,39,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250033CVP,2025-02-19 18:00,36,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250035CVP,2025-02-19 18:00,41,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250036CVP,2025-02-19 20:00,36,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250037CVP,2025-02-19 20:00,37,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250040CVP,2025-02-19 22:00,39,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250042CVP,2025-02-19 22:00,37,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250041CVP,2025-02-19 22:00,40,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250038CVP,2025-02-19 22:00,39,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250039CVP,2025-02-19 22:00,38,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250043CVP,2025-02-19 23:59,40,235,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250045CVP,2025-02-20 02:00,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250044CVP,2025-02-20 02:00,35,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250050CVP,2025-02-20 04:00,36,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250049CVP,2025-02-20 04:00,38,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250046CVP,2025-02-20 04:00,40,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250048CVP,2025-02-20 04:00,38,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250051CVP,2025-02-20 10:00,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250052CVP,2025-02-20 20:00,40,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250055CVP,2025-02-20 20:00,40,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250054CVP,2025-02-20 20:00,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250053CVP,2025-02-20 20:00,35,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250058CVP,2025-02-20 22:00,38,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250057CVP,2025-02-20 22:00,37,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250056CVP,2025-02-20 22:00,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250060CVP,2025-02-20 22:00,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250059CVP,2025-02-20 22:00,33,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250061CVP,2025-02-20 22:00,34,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250062CVP,2025-02-20 22:00,41,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250063CVP,2025-02-20 23:59,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250066CVP,2025-02-20 23:59,39,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250067CVP,2025-02-21 02:00,36,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250068CVP,2025-02-21 14:00,37,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250069CVP,2025-02-21 16:00,39,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250070CVP,2025-02-21 18:00,38,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250071CVP,2025-02-21 18:00,39,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250073CVP,2025-02-21 20:00,40,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250074CVP,2025-02-21 20:00,38,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250072CVP,2025-02-21 20:00,37,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250083CVP,2025-02-21 22:00,34,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250075CVP,2025-02-21 22:00,36,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250078CVP,2025-02-21 22:00,34,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250077CVP,2025-02-21 22:00,37,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250079CVP,2025-02-21 22:00,38,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250081CVP,2025-02-21 22:00,37,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250076CVP,2025-02-21 22:00,38,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250082CVP,2025-02-21 22:00,38,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250080CVP,2025-02-21 22:00,36,237,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250084CVP,2025-02-21 23:59,147,237,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250085CVP,2025-02-22 02:00,39,238,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250087CVP,2025-02-22 02:00,41,238,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250086CVP,2025-02-22 02:00,37,238,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250088CVP,2025-02-22 04:00,61,238,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250089CVP,2025-02-22 04:00,43,238,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250091CVP,2025-02-22 06:00,42,238,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250090CVP,2025-02-22 06:00,36,238,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250092CVP,2025-02-22 20:00,42,238,,Late,Fall,,CVP,Fall,
+C250094CVP,2025-02-22 22:00,38,238,,Late,Fall,,CVP,Fall,
+C250100CVP,2025-02-22 23:59,39,238,,Late,Fall,,CVP,Fall,
+C250095CVP,2025-02-22 23:59,41,238,,Late,Fall,,CVP,Fall,
+C250101CVP,2025-02-22 23:59,43,238,,Late,Fall,,CVP,Fall,
+C250097CVP,2025-02-22 23:59,38,238,,Late,Fall,,CVP,Fall,
+C250098CVP,2025-02-22 23:59,42,238,,Late,Fall,,CVP,Fall,
+C250099CVP,2025-02-22 23:59,41,238,,Late,Fall,,CVP,Fall,
+C250103CVP,2025-02-23 02:00,39,239,,Late,Fall,,CVP,Fall,
+C250105CVP,2025-02-23 06:00,67,239,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250106CVP,2025-02-23 06:00,41,239,,Late,Fall,,CVP,Fall,
+C250110CVP,2025-02-23 22:00,38,239,,Late,Fall,,CVP,Fall,
+C250109CVP,2025-02-23 22:00,38,239,,Late,Fall,,CVP,Fall,
+C250108CVP,2025-02-23 22:00,41,239,,Late,Fall,,CVP,Fall,
+C250112CVP,2025-02-23 23:59,37,239,,Late,Fall,,CVP,Fall,
+C250111CVP,2025-02-23 23:59,41,239,,Late,Fall,,CVP,Fall,
+C250114CVP,2025-02-24 02:00,38,240,,Late,Fall,,CVP,Fall,
+C250115CVP,2025-02-24 02:00,44,240,,Late,Fall,,CVP,Fall,
+C250113CVP,2025-02-24 02:00,44,240,,Late,Fall,,CVP,Fall,
+C250116CVP,2025-02-24 02:00,38,240,,Late,Fall,,CVP,Fall,
+C250117CVP,2025-02-25 02:00,45,241,,Intermediate,Fall,,CVP,Fall,
+C250118CVP,2025-02-25 06:00,38,241,,Late,Fall,,CVP,Fall,
+C250119CVP,2025-02-25 06:00,37,241,,Late,Fall,,CVP,Fall,
+C250121CVP,2025-02-25 12:00,42,241,,Late,Fall,,CVP,Fall,
+C250120CVP,2025-02-25 12:00,36,241,,Late,Fall,,CVP,Fall,
+C250122CVP,2025-02-25 14:00,126,241,,Early,Winter,,CVP,Winter,Winter
+C250123CVP,2025-02-25 20:00,49,241,,Late,Fall,,CVP,Fall,
+C250124CVP,2025-02-25 22:00,69,241,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: No SHERLOCK Detection
+C250125CVP,2025-02-25 22:00,63,241,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250128CVP,2025-02-25 22:00,39,241,,Intermediate,Fall,,CVP,Fall,
+C250126CVP,2025-02-25 22:00,47,241,,Late,Fall,,CVP,Fall,
+C250129CVP,2025-02-26 08:00,227,242,,O. mykiss,O. mykiss,,CVP,Winter,Fall / Late Fall
+C250131CVP,2025-02-26 20:00,45,242,,Late,Fall,,CVP,Fall,
+C250132CVP,2025-02-26 20:00,41,242,,Late,Fall,,CVP,Fall,
+C250134CVP,2025-02-27 04:00,42,243,,Intermediate,Fall,,CVP,Fall,
+C250133CVP,2025-02-27 04:00,40,243,,Late,Fall,,CVP,Fall,
+C250136CVP,2025-02-27 16:00,44,243,,Late,Fall,,CVP,Fall,
+C250137CVP,2025-02-27 20:00,49,243,,Late,Fall,,CVP,Fall,
+C250138CVP,2025-02-27 22:00,44,243,,Intermediate,Fall,,CVP,Fall,
+C250139CVP,2025-02-27 22:00,41,243,,Late,Fall,,CVP,Fall,
+C250141CVP,2025-02-28 06:00,43,244,,Late,Fall,,CVP,Fall,
+C250140CVP,2025-02-28 06:00,45,244,,Late,Fall,,CVP,Fall,
+C250142CVP,2025-03-02 23:59,131,246,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250163CVP,2025-03-04 20:00,67,248,,Intermediate,Fall,,CVP,Spring,
+C250164CVP,2025-03-04 22:00,55,248,,Late,Fall,,CVP,Fall,
+C250165CVP,2025-03-04 22:00,75,248,,Intermediate,Fall,,CVP,Spring,
+C250166CVP,2025-03-05 20:00,72,249,,Intermediate,Fall,,CVP,Fall,Referred to GTseq: heterozygote
+C250167CVP,2025-03-05 22:00,103,249,,Intermediate,Winter,,CVP,Winter,Winter
+C250176CVP,2025-03-08 16:00,97,252,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: No SHERLOCK Detection
+C250178CVP,2025-03-08 20:00,125,252,,Early,Winter,,CVP,Winter,Referred to GTseq: heterozygote
+C250185CVP,2025-03-09 20:00,73,253,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: No SHERLOCK Detection
+C250189CVP,2025-03-10 02:00,103,254,,Early,Spring,Feather River,CVP,Winter,Spring
+C250192CVP,2025-03-10 06:00,84,254,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250195CVP,2025-03-10 23:59,108,254,,Early,Spring,Feather River,CVP,Winter,Spring
+C250201CVP,2025-03-12 22:00,65,256,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250203CVP,2025-03-13 08:00,123,257,,Early,Spring,Mill/Deer Creek Spring,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250204CVP,2025-03-13 10:00,111,257,,Early,Spring,Feather River,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250211CVP,2025-03-14 20:00,134,258,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250212CVP,2025-03-14 22:00,65,258,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250214CVP,2025-03-16 06:00,126,260,,Early,Winter,,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250217CVP,2025-03-16 20:00,127,260,,Early,Winter,,CVP,Winter,Winter
+C250218CVP,2025-03-16 20:00,136,260,,Early,Winter,,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250219CVP,2025-03-16 22:00,67,260,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250221CVP,2025-03-17 16:00,132,261,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250222CVP,2025-03-17 18:00,115,261,,Intermediate,Winter,,CVP,Winter,Referred to GTseq: heterozygote
+C250223CVP,2025-03-17 18:00,116,261,,Early,Fall,,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250244SWP,2025-03-18 11:00,111,262,,Early,Spring,Feather River,SWP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250227CVP,2025-03-18 18:00,204,262,,Late,Fall,,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250230CVP,2025-03-19 02:00,154,263,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250231CVP,2025-03-19 08:00,109,263,,Early,Winter,,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250246SWP,2025-03-19 11:00,109,263,,Intermediate,Fall,,SWP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250239CVP,2025-03-20 16:00,117,264,,Early,Spring,Feather River,CVP,Winter,Spring
+C250245CVP,2025-03-22 02:00,120,266,,Early,Spring,Feather River,CVP,Winter,Referred to GTseq: No SHERLOCK Detection
+C250249CVP,2025-03-23 04:00,133,267,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250258CVP,2025-03-24 08:00,114,268,,Early,Winter,,CVP,Winter,Winter
+C250168CVP,2025-03-06 10:00,47,250,,Late,Fall,,CVP,Fall,
+C250169CVP,2025-03-07 10:00,41,251,,Late,Fall,,CVP,Fall,
+C250170CVP,2025-03-07 20:00,42,251,,Late,Fall,,CVP,Fall,
+C250171CVP,2025-03-07 20:00,41,251,,Late,Fall,,CVP,Fall,
+C250173CVP,2025-03-08 02:00,59,252,,Late,Fall,,CVP,Fall,
+C250174CVP,2025-03-08 04:00,48,252,,Late,Fall,,CVP,Fall,
+C250175CVP,2025-03-08 04:00,62,252,,Late,Fall,,CVP,Fall,
+C250177CVP,2025-03-08 20:00,109,252,,,,,CVP,,Spring
+C250179CVP,2025-03-09 06:00,57,253,,Late,Fall,,CVP,Fall,
+C250180CVP,2025-03-09 06:00,60,253,,Intermediate,Fall,,CVP,Fall,
+C250181CVP,2025-03-09 08:00,59,253,,Early,Spring,Feather River,CVP,Fall,Spring
+C250182CVP,2025-03-09 14:00,53,253,,Late,Fall,,CVP,Fall,
+C250183CVP,2025-03-09 20:00,52,253,,Intermediate,Fall,,CVP,Fall,
+C250184CVP,2025-03-09 20:00,50,253,,Late,Fall,,CVP,Fall,
+C250186CVP,2025-03-09 22:00,43,253,,Late,Fall,,CVP,Fall,
+C250187CVP,2025-03-09 22:00,46,253,,Late,Fall,,CVP,Fall,
+C250188CVP,2025-03-09 23:59,49,253,,Late,Fall,,CVP,Fall,
+C250190CVP,2025-03-10 04:00,46,254,,Late,Fall,,CVP,Fall,
+C250191CVP,2025-03-10 04:00,52,254,,Late,Fall,,CVP,Fall,
+C250193CVP,2025-03-10 20:00,41,254,,Late,Fall,,CVP,Fall,
+C250194CVP,2025-03-10 22:00,41,254,,Late,Fall,,CVP,Fall,
+C250197CVP,2025-03-11 06:00,45,255,,Late,Fall,,CVP,Fall,
+C250198CVP,2025-03-11 08:00,47,255,,Late,Fall,,CVP,Fall,
+C250199CVP,2025-03-12 08:00,43,256,,Intermediate,Fall,,CVP,Fall,
+C250200CVP,2025-03-12 20:00,47,256,,Late,Fall,,CVP,Fall,
+C250202CVP,2025-03-12 22:00,59,256,,Late,Fall,,CVP,Fall,
+C250205CVP,2025-03-13 16:00,59,257,,Late,Fall,,CVP,Fall,
+C250207CVP,2025-03-13 20:00,55,257,,Late,Fall,,CVP,Fall,
+C250208CVP,2025-03-14 14:00,44,258,,Late,Fall,,CVP,Fall,
+C250209CVP,2025-03-14 14:00,47,258,,Late,Fall,,CVP,Fall,
+C250210CVP,2025-03-14 16:00,46,258,,Late,Fall,,CVP,Fall,
+C250213CVP,2025-03-15 18:00,56,259,,Late,Fall,,CVP,Fall,
+C250215CVP,2025-03-16 08:00,52,260,,Early,Spring,Feather River,CVP,Fall,Spring
+C250216CVP,2025-03-16 16:00,58,260,,Late,Fall,,CVP,Fall,
+C250224CVP,2025-03-17 22:00,48,261,,Late,Fall,,CVP,Fall,
+C250225CVP,2025-03-17 22:00,63,261,,Late,Fall,,CVP,Fall,
+C250226CVP,2025-03-17 23:59,44,261,,Late,Fall,,CVP,Fall,
+C250228CVP,2025-03-18 20:00,102,262,,Early,Spring,Feather River,CVP,Spring,Spring
+C250229CVP,2025-03-18 22:00,84,262,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: No SHERLOCK Detection
+C250232CVPa,2025-03-19 10:00,76,263,,Late,Fall,,CVP,Spring,
+C250245SWP,2025-03-19 09:00,103,263,,Early,Spring,Feather River,SWP,Spring,Spring
+C250341SWP,2025-04-06 09:00,128,281,,Early,Spring,Feather River,SWP,Winter,Spring
+C250363CVP,2025-04-07 06:00,210,282,,Late,Fall,,CVP,Winter,Fall / Late Fall
+C250233CVP,2025-03-19 14:00,58,263,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250247SWP,2025-03-19 16:00,60,263,,Early,Spring,Feather River,SWP,Fall,Referred to GTseq: No SHERLOCK Detection
+C250234CVP,2025-03-19 18:00,52,263,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250235CVP,2025-03-19 20:00,71,263,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250237CVP,2025-03-19 20:00,48,263,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250236CVP,2025-03-19 20:00,87,263,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250238CVP,2025-03-19 22:00,51,263,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250248SWP,2025-03-20 07:00,65,264,,Late,Fall,,SWP,Fall,Fall / Late Fall
+C250249SWP,2025-03-20 08:00,82,264,,Intermediate,Fall,,SWP,Spring,Referred to GTseq: heterozygote
+C250240CVP,2025-03-20 22:00,51,264,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250241CVP,2025-03-20 22:00,58,264,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250242CVP,2025-03-21 14:00,52,265,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250244CVP,2025-03-21 20:00,65,265,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250243CVP,2025-03-21 20:00,59,265,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250246CVP,2025-03-22 06:00,90,266,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: heterozygote
+C250247CVP,2025-03-22 20:00,110,266,,Early,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250248CVP,2025-03-22 23:59,59,266,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250250CVP,2025-03-23 04:00,55,267,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250251CVP,2025-03-23 04:00,52,267,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250250SWP,2025-03-23 05:00,105,267,,Early,Fall,,SWP,Spring,Referred to GTseq: heterozygote
+C250252CVP,2025-03-23 06:00,58,267,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250253CVP,2025-03-23 06:00,68,267,,Early,Spring,Feather River,CVP,Fall,Referred to GTseq: heterozygote
+C250254CVP,2025-03-23 23:59,89,267,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250255CVP,2025-03-24 02:00,57,268,,Intermediate,Fall,,CVP,Fall,Referred to GTseq: heterozygote
+C250256CVP,2025-03-24 04:00,64,268,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250257CVP,2025-03-24 06:00,82,268,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250259CVP,2025-03-24 12:00,66,268,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250261CVP,2025-03-24 20:00,105,268,,Early,Fall,,CVP,Spring,Spring
+C250260CVP,2025-03-24 20:00,64,268,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250262CVP,2025-03-24 22:00,97,268,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: No SHERLOCK Detection
+C250263CVP,2025-03-24 23:59,90,268,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250264CVP,2025-03-24 23:59,101,268,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: heterozygote
+C250265CVP,2025-03-25 12:00,86,269,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: heterozygote
+C250266CVP,2025-03-25 20:00,84,269,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250267CVP,2025-03-25 23:59,97,269,,Early,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250268CVP,2025-03-26 04:00,83,270,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250269CVP,2025-03-26 04:00,85,270,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250270CVP,2025-03-27 02:00,100,271,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250275CVP,2025-03-27 04:00,100,271,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250274CVP,2025-03-27 04:00,60,271,,Intermediate,Fall,,CVP,Fall,Referred to GTseq: heterozygote
+C250271CVP,2025-03-27 04:00,104,271,,Early,Fall,,CVP,Spring,Spring
+C250273CVP,2025-03-27 04:00,61,271,,Intermediate,Fall,,CVP,Fall,Referred to GTseq: heterozygote
+C250272CVP,2025-03-27 04:00,103,271,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: heterozygote
+C250276CVP,2025-03-27 06:00,86,271,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250163SWP,2025-03-27 16:30,96,271,,Intermediate,Fall,,SWP,Spring,Referred to GTseq: heterozygote
+C250277CVP,2025-03-27 22:00,95,271,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250325CVP,2025-03-28 20:00,102,272,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250326CVP,2025-03-29 06:00,105,273,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250328CVP,2025-03-29 16:00,100,273,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: heterozygote
+C250327CVP,2025-03-29 16:00,109,273,,Early,Spring,Feather River,CVP,Spring,Spring
+C250329CVPa,2025-03-30 10:00,86,274,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250330CVP,2025-03-31 04:00,90,275,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250325SWP,2025-03-31 09:00,79,275,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250326SWP,2025-03-31 11:00,81,275,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250331CVP,2025-03-31 18:00,82,275,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250332CVP,2025-03-31 18:00,86,275,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250333CVP,2025-04-01 06:00,84,276,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250327SWP,2025-04-01 16:00,83,276,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250335CVP,2025-04-01 20:00,96,276,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250334CVP,2025-04-01 20:00,82,276,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250336CVP,2025-04-02 08:00,89,277,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250339CVP,2025-04-02 22:00,82,277,,Early,Fall,,CVP,Spring,Spring
+C250340CVP,2025-04-02 23:59,87,277,,Early,Spring,Feather River,CVP,Spring,Spring
+C250341CVP,2025-04-03 02:00,61,278,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250342CVP,2025-04-03 04:00,82,278,,Early,Spring,Feather River,CVP,Spring,Spring
+C250328SWP,2025-04-03 11:00,93,278,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250329SWP,2025-04-03 23:59,95,278,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250343CVP,2025-04-04 04:00,70,279,,Intermediate,Fall,,CVP,Fall,Referred to GTseq: heterozygote
+C250344CVP,2025-04-04 04:00,83,279,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250330SWP,2025-04-04 09:00,93,279,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250333SWP,2025-04-04 11:00,111,279,,Early,Spring,Feather River,SWP,Spring,Spring
+C250331SWP,2025-04-04 11:00,85,279,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250332SWP,2025-04-04 11:00,90,279,,Early,Spring,Feather River,SWP,Spring,Referred to GTseq: heterozygote
+C250345CVP,2025-04-04 14:00,91,279,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250334SWP,2025-04-04 18:30,83,279,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250346CVP,2025-04-05 02:00,89,280,,Early,Spring,Feather River,CVP,Spring,Referred to GTseq: heterozygote
+C250348CVP,2025-04-05 04:00,66,280,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250347CVP,2025-04-05 04:00,86,280,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250335SWP,2025-04-05 09:00,86,280,,Intermediate,Fall,,SWP,Spring,Referred to GTseq: heterozygote
+C250336SWP,2025-04-05 09:00,102,280,,Early,Spring,Feather River,SWP,Spring,Spring
+C250337SWP,2025-04-05 11:00,91,280,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C259001SWP,2025-04-05 13:00,94,280,,Intermediate,Fall,,SWP,Spring,Referred to GTseq: heterozygote
+C250339SWP,2025-04-05 15:00,93,280,,Early,Spring,Feather River,SWP,Spring,Spring
+C250338SWP,2025-04-05 15:00,92,280,,Early,Spring,Feather River,SWP,Spring,Spring
+C250340SWP,2025-04-05 17:00,91,280,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250349CVP,2025-04-05 22:00,84,280,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250350CVP,2025-04-05 22:00,76,280,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250351CVP,2025-04-05 23:59,69,280,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250352CVP,2025-04-05 23:59,82,280,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250353CVP,2025-04-06 02:00,78,281,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250354CVP,2025-04-06 06:00,96,281,,Early,Spring,Feather River,CVP,Spring,Spring
+C250342SWP,2025-04-06 09:00,98,281,,Intermediate,Fall,,SWP,Spring,Referred to GTseq: heterozygote
+C250343SWP,2025-04-06 11:00,106,281,,Early,Spring,Feather River,SWP,Spring,Referred to GTseq: No SHERLOCK Detection
+C250344SWP,2025-04-06 13:00,98,281,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250356CVP,2025-04-06 14:00,74,281,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250355CVP,2025-04-06 14:00,88,281,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250345SWP,2025-04-06 15:00,88,281,,Early,Spring,Feather River,SWP,Spring,Spring
+C250346SWP,2025-04-06 17:00,87,281,,Late,Fall,,SWP,Spring,Fall / Late Fall
+C250347SWP,2025-04-06 20:30,85,281,,Early,Spring,Feather River,SWP,Spring,Spring
+C250357CVP,2025-04-06 22:00,49,281,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250358CVP,2025-04-06 23:59,74,281,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250359CVP,2025-04-07 02:00,71,282,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250360CVP,2025-04-07 02:00,77,282,,Late,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250361CVP,2025-04-07 04:00,88,282,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250362CVP,2025-04-07 04:00,86,282,,Late,Fall,,CVP,Spring,Fall / Late Fall
+C250366CVP,2025-04-07 06:00,87,282,,Early,Spring,Feather River,CVP,Spring,Spring
+C250364CVP,2025-04-07 06:00,74,282,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250367CVP,2025-04-07 06:00,97,282,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250365CVP,2025-04-07 06:00,84,282,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250348SWP,2025-04-07 09:00,91,282,,Early,Spring,Feather River,SWP,Spring,Spring
+C250368CVP,2025-04-07 12:00,114,282,,Late,Fall,,CVP,Spring,
+C250350SWP,2025-04-07 13:00,84,282,,Late,Fall,,SWP,Spring,
+C250349SWP,2025-04-07 13:00,95,282,,Early,Fall,,SWP,Spring,
+C250351SWP,2025-04-07 13:00,91,282,,Early,Spring,Feather River,SWP,Spring,
+C250352SWP,2025-04-07 18:00,89,282,,Intermediate,Fall,,SWP,Spring,
+C250353SWP,2025-04-07 19:00,91,282,,Early,Spring,Feather River,SWP,Spring,
+C250369CVP,2025-04-07 22:00,73,282,,Late,Fall,,CVP,Fall,
+C250354SWP,2025-04-08 03:00,94,283,,Early,Spring,Feather River,SWP,Spring,
+C250370CVP,2025-04-08 10:00,85,283,,Late,Fall,,CVP,Spring,
+C250372CVP,2025-04-08 16:00,86,283,,Late,Fall,,CVP,Spring,
+C250374CVP,2025-04-08 23:59,98,283,,Early,Spring,Feather River,CVP,Spring,
+C250375CVP,2025-04-09 02:00,57,284,,Late,Fall,,CVP,Fall,
+C250376CVP,2025-04-09 02:00,72,284,,Late,Fall,,CVP,Fall,
+C250378CVP,2025-04-09 04:00,65,284,,Late,Fall,,CVP,Fall,
+C250377CVP,2025-04-09 04:00,85,284,,Late,Fall,,CVP,Spring,
+C250379CVP,2025-04-09 04:00,93,284,,Late,Fall,,CVP,Spring,
+C250380CVP,2025-04-09 14:00,82,284,,Early,Spring,Feather River,CVP,Spring,
+C250355SWP,2025-04-09 19:00,75,284,,Late,Fall,,SWP,Fall,
+C250381CVP,2025-04-09 22:00,101,284,,Intermediate,Fall,,CVP,Spring,
+C250382CVP,2025-04-10 04:00,83,285,,Late,Fall,,CVP,Spring,
+C250383CVP,2025-04-10 04:00,87,285,,Late,Fall,,CVP,Spring,
+C250384CVP,2025-04-10 04:00,92,285,,Early,Spring,Feather River,CVP,Spring,
+C250387CVP,2025-04-11 04:00,72,286,,Late,Fall,,CVP,Fall,
+C250386CVP,2025-04-11 04:00,77,286,,Late,Fall,,CVP,Fall,
+C250388CVP,2025-04-11 06:00,87,286,,Intermediate,Fall,,CVP,Spring,
+C250389CVP,2025-04-11 14:00,72,286,,Late,Fall,,CVP,Fall,
+C250356SWP,2025-04-11 15:00,89,286,,Early,Spring,Feather River,SWP,Spring,
+C250357SWP,2025-04-11 16:30,99,286,,Early,Spring,Feather River,SWP,Spring,
+C250390CVP,2025-04-12 04:00,84,287,,Late,Fall,,CVP,Spring,
+C250391CVP,2025-04-12 14:00,87,287,,Early,Spring,Feather River,CVP,Spring,
+C250392CVP,2025-04-12 16:00,96,287,,Late,Fall,,CVP,Spring,
+C250393CVP,2025-04-13 02:00,85,288,,Late,Fall,,CVP,Spring,
+C250394CVP,2025-04-13 04:00,93,288,,Late,Fall,,CVP,Spring,
+C250395CVP,2025-04-13 04:00,75,288,,Late,Fall,,CVP,Fall,
+C250396CVP,2025-04-13 04:00,83,288,,Late,Fall,,CVP,Spring,
+C250358SWP,2025-04-13 13:00,72,288,,Late,Fall,,SWP,Fall,
+C250397CVP,2025-04-13 14:00,72,288,,Late,Fall,,CVP,Fall,
+C250359SWP,2025-04-13 18:00,88,288,,Late,Fall,,SWP,Spring,
+C250398CVP,2025-04-13 20:00,77,288,,Late,Fall,,CVP,Fall,
+C250399CVP,2025-04-13 22:00,80,288,,Late,Fall,,CVP,Spring,
+C250400CVP,2025-04-13 22:00,84,288,,Late,Fall,,CVP,Spring,
+C250401CVP,2025-04-14 12:00,81,289,,Late,Fall,,CVP,Spring,
+C250402CVP,2025-04-14 12:00,90,289,,Late,Fall,,CVP,Spring,
+C250361SWP,2025-04-14 13:00,77,289,,Late,Fall,,SWP,Fall,
+C250360SWP,2025-04-14 13:00,101,289,,Late,Fall,,SWP,Spring,
+C250362SWP,2025-04-14 16:30,99,289,,Intermediate,Fall,,SWP,Spring,
+C250364SWP,2025-04-14 16:30,77,289,,Late,Fall,,SWP,Fall,
+C250363SWP,2025-04-14 16:30,80,289,,Intermediate,Fall,,SWP,Spring,
+C250403CVP,2025-04-14 18:00,80,289,,Late,Fall,,CVP,Spring,
+C250405CVP,2025-04-14 22:00,90,289,,Late,Fall,,CVP,Spring,
+C250404CVP,2025-04-14 22:00,66,289,,Late,Fall,,CVP,Fall,
+C250406CVP,2025-04-14 23:59,81,289,,Late,Fall,,CVP,Spring,
+C250408CVP,2025-04-15 04:00,80,290,,Late,Fall,,CVP,Spring,
+C250407CVP,2025-04-15 04:00,73,290,,Late,Fall,,CVP,Fall,
+C250410CVP,2025-04-15 04:00,71,290,,Late,Fall,,CVP,Fall,
+C250409CVP,2025-04-15 04:00,75,290,,Late,Fall,,CVP,Fall,
+C250411CVP,2025-04-15 04:00,70,290,,Late,Fall,,CVP,Fall,
+C250406SWP,2025-04-15 15:00,82,290,,Late,Fall,,SWP,Spring,
+C250413CVP,2025-04-15 18:00,76,290,,Late,Fall,,CVP,Fall,
+C250414CVP,2025-04-15 18:00,78,290,,Late,Fall,,CVP,Fall,
+C250407SWP,2025-04-15 18:00,77,290,,Late,Fall,,SWP,Fall,
+C250412CVP,2025-04-15 18:00,85,290,,Late,Fall,,CVP,Spring,
+C250415CVP,2025-04-15 20:00,92,290,,Late,Fall,,CVP,Spring,
+C250417CVP,2025-04-15 20:00,76,290,,Late,Fall,,CVP,Fall,
+C250416CVP,2025-04-15 20:00,80,290,,Late,Fall,,CVP,Spring,
+C250419CVP,2025-04-15 22:00,62,290,,Late,Fall,,CVP,Fall,
+C250418CVP,2025-04-15 22:00,79,290,,Late,Fall,,CVP,Fall,
+C250420CVP,2025-04-15 23:59,85,290,,Late,Fall,,CVP,Spring,
+C250421CVP,2025-04-16 06:00,85,291,,Late,Fall,,CVP,Spring,
+C250408SWPa,2025-04-16 11:00,73,291,,Late,Fall,,SWP,Fall,
+C250409SWP,2025-04-16 16:30,78,291,,Late,Fall,,SWP,Fall,
+C250422CVP,2025-04-16 20:00,83,291,,Intermediate,Fall,,CVP,Spring,
+C250425CVP,2025-04-16 20:00,82,291,,Late,Fall,,CVP,Spring,
+C250423CVP,2025-04-16 20:00,77,291,,Late,Fall,,CVP,Fall,
+C250424CVP,2025-04-16 20:00,82,291,,Late,Fall,,CVP,Spring,
+C250428CVP,2025-04-16 22:00,81,291,,Late,Fall,,CVP,Spring,
+C250426CVP,2025-04-16 22:00,83,291,,Late,Fall,,CVP,Spring,
+C250427CVP,2025-04-16 22:00,83,291,,Late,Fall,,CVP,Spring,
+C250429CVP,2025-04-17 04:00,89,292,,Late,Fall,,CVP,Spring,
+C250430CVP,2025-04-17 04:00,90,292,,Early,Spring,Feather River,CVP,Spring,
+C250431CVP,2025-04-17 06:00,70,292,,Late,Fall,,CVP,Fall,
+C250365SWP,2025-04-17 15:00,86,292,,Late,Fall,,SWP,Spring,
+C250432CVP,2025-04-17 16:00,79,292,,Late,Fall,,CVP,Fall,
+C250433CVP,2025-04-17 16:00,84,292,,Late,Fall,,CVP,Spring,
+C250369SWP,2025-04-17 16:30,82,292,,Late,Fall,,SWP,Spring,
+C250374SWP,2025-04-17 16:30,81,292,,Intermediate,Fall,,SWP,Fall,
+C250368SWP,2025-04-17 16:30,97,292,,Late,Fall,,SWP,Spring,
+C250375SWP,2025-04-17 16:30,89,292,,Intermediate,Fall,,SWP,Spring,
+C250373SWP,2025-04-17 16:30,75,292,,Late,Fall,,SWP,Fall,
+C250371SWP,2025-04-17 16:30,103,292,,Early,Spring,Feather River,SWP,Spring,
+C250367SWP,2025-04-17 16:30,92,292,,Intermediate,Fall,,SWP,Spring,
+C250372SWP,2025-04-17 16:30,93,292,,Late,Fall,,SWP,Spring,
+C250366SWP,2025-04-17 16:30,75,292,,Late,Fall,,SWP,Fall,
+C250370SWP,2025-04-17 16:30,103,292,,Late,Fall,,SWP,Spring,
+C250434CVP,2025-04-17 22:00,78,292,,Late,Fall,,CVP,Fall,
+C250378SWP,2025-04-18 15:30,86,293,,Late,Fall,,SWP,Spring,
+C250376SWP,2025-04-18 15:30,103,293,,Late,Fall,,SWP,Spring,
+C250379SWP,2025-04-18 15:30,83,293,,Late,Fall,,SWP,Spring,
+C250377SWP,2025-04-18 15:30,102,293,,Late,Fall,,SWP,Spring,
+C250380SWP,2025-04-18 15:30,78,293,,Late,Fall,,SWP,Fall,
+C250435CVP,2025-04-18 22:00,93,293,,Late,Fall,,CVP,Spring,
+C250436CVP,2025-04-19 02:00,76,294,,Late,Fall,,CVP,Fall,
+C250437CVP,2025-04-19 12:00,81,294,,Late,Fall,,CVP,Fall,
+C250381SWP,2025-04-19 15:30,102,294,,Late,Fall,,SWP,Spring,
+C250382SWP,2025-04-19 15:30,94,294,,Late,Fall,,SWP,Spring,
+C250438CVP,2025-04-20 04:00,100,295,,Late,Fall,,CVP,Spring,
+C250443CVP,2025-04-20 23:59,83,295,,Late,Fall,,CVP,Spring,
+C250440CVP,2025-04-20 23:59,81,295,,Late,Fall,,CVP,Fall,
+C250441CVP,2025-04-20 23:59,78,295,,Late,Fall,,CVP,Fall,
+C250444CVP,2025-04-20 23:59,89,295,,Intermediate,Fall,,CVP,Spring,
+C250442CVP,2025-04-20 23:59,85,295,,Late,Fall,,CVP,Spring,
+C250439CVP,2025-04-20 23:59,79,295,,Late,Fall,,CVP,Fall,
+C250329CVPb,2025-03-30 10:00,86,,,,,,CVP,Spring,Fall / Late Fall
+C250196CVP,2025-03-11 06:00,35,,,Pending,Pending,,CVP,Fall,Fall / Late Fall
+C250206CVP,2025-03-13 20:00,51,,,Pending,Pending,,CVP,Fall,Fall / Late Fall
+C250220CVP,2025-03-17 02:00,56,,,Pending,Pending,,CVP,Fall,Fall / Late Fall
+C250065CVP,2025-02-20 23:59,35,236,,Late,Fall,,CVP,Fall,Fall / Late Fall
+C250107CVP,2025-02-23 06:00,40,239,,Intermediate,Fall,,CVP,Fall,
+C250127CVP,2025-02-25 22:00,48,241,,Early,Spring,Feather River,CVP,Fall,
+C250337CVP,2025-04-02 04:00,78,277,,Intermediate,Fall,,CVP,Spring,Referred to GTseq: heterozygote
+C250383SWP,2025-04-21 16:30,76,296,,Late,Fall,,SWP,Fall,
+C250385SWP,2025-04-21 16:30,104,296,,Late,Fall,,SWP,Spring,
+C250384SWP,2025-04-21 16:30,79,296,,Late,Fall,,SWP,Fall,
+C250445CVP,2025-04-21 22:00,86,296,,Late,Fall,,CVP,Spring,
+C250446CVP,2025-04-22 02:00,71,297,,Late,Fall,,CVP,Fall,
+C250447CVP,2025-04-22 02:00,81,297,,Late,Fall,,CVP,Fall,
+C250448CVP,2025-04-22 02:00,84,297,,Late,Fall,,CVP,Spring,
+C250452CVP,2025-04-22 04:00,84,297,,Late,Fall,,CVP,Spring,
+C250450CVP,2025-04-22 04:00,82,297,,Late,Fall,,CVP,Fall,
+C250449CVP,2025-04-22 04:00,77,297,,Late,Fall,,CVP,Fall,
+C250451CVP,2025-04-22 04:00,80,297,,Late,Fall,,CVP,Fall,
+C250453CVP,2025-04-22 06:00,71,297,,Late,Fall,,CVP,Fall,
+C250389SWP,2025-04-22 16:30,83,297,,Late,Fall,,SWP,Fall,
+C250386SWP,2025-04-22 16:30,84,297,,Late,Fall,,SWP,Spring,
+C250388SWP,2025-04-22 16:30,83,297,,Late,Fall,,SWP,Fall,
+C250387SWP,2025-04-22 16:30,81,297,,Late,Fall,,SWP,Fall,
+C250454CVP,2025-04-22 22:00,76,297,,Late,Fall,,CVP,Fall,
+C250455CVP,2025-04-22 22:00,84,297,,Late,Fall,,CVP,Spring,
+C250456CVP,2025-04-22 23:59,85,297,,Late,Fall,,CVP,Spring,
+C250457CVP,2025-04-23 02:00,84,298,,Late,Fall,,CVP,Fall,
+C250458CVP,2025-04-23 02:00,80,298,,Late,Fall,,CVP,Fall,
+C250460CVP,2025-04-23 04:00,82,298,,Late,Fall,,CVP,Fall,
+C250459CVP,2025-04-23 04:00,93,298,,Intermediate,Fall,,CVP,Spring,
+C250461CVP,2025-04-23 10:00,80,298,,Late,Fall,,CVP,Fall,
+C250462CVP,2025-04-23 16:00,73,298,,Intermediate,Fall,,CVP,Fall,
+C250410SWP,2025-04-23 18:30,81,298,,Late,Fall,,SWP,Fall,
+C250463CVP,2025-04-23 23:59,85,298,,Late,Fall,,CVP,Spring,
+C250391SWP,2025-04-24 16:30,98,299,,Intermediate,Fall,,SWP,Spring,
+C250390SWP,2025-04-24 16:30,114,299,,Intermediate,Fall,,SWP,Spring,
+C250464CVP,2025-04-24 22:00,100,299,,Early,Spring,Feather River,CVP,Spring,
+C250465CVP,2025-04-24 23:59,76,299,,Late,Fall,,CVP,Fall,
+C250466CVP,2025-04-25 02:00,86,300,,Late,Fall,,CVP,Spring,
+C250467CVP,2025-04-25 04:00,71,300,,Late,Fall,,CVP,Fall,
+C250468CVP,2025-04-25 04:00,90,300,,Late,Fall,,CVP,Spring,
+C250469CVP,2025-04-25 06:00,94,300,,Late,Fall,,CVP,Spring,
+C250470CVPa,2025-04-25 08:00,84,300,,Late,Fall,,CVP,Fall,
+C250471CVP,2025-04-25 10:00,86,300,,Intermediate,Fall,,CVP,Spring,
+C250474CVP,2025-04-25 16:00,81,300,,Late,Fall,,CVP,Fall,
+C250473CVP,2025-04-25 16:00,88,300,,Late,Fall,,CVP,Spring,
+C250472CVP,2025-04-25 16:00,83,300,,Late,Fall,,CVP,Fall,
+C250392SWPa,2025-04-25 16:30,82,300,,Late,Fall,,SWP,Fall,
+C250393SWP,2025-04-25 16:30,82,300,,Late,Fall,,SWP,Fall,
+C250394SWP,2025-04-25 16:30,85,300,,Late,Fall,,SWP,Fall,
+C250475CVP,2025-04-25 22:00,95,300,,Intermediate,Fall,,CVP,Spring,
+C250476CVP,2025-04-25 22:00,88,300,,Late,Fall,,CVP,Spring,
+C250478CVP,2025-04-25 23:59,89,300,,Late,Fall,,CVP,Spring,
+C250479CVPa,2025-04-25 23:59,92,300,,Late,Fall,,CVP,Spring,
+C250477CVP,2025-04-25 23:59,82,300,,Late,Fall,,CVP,Fall,
+C250480CVP,2025-04-25 23:59,87,300,,Late,Fall,,CVP,Spring,
+C250481CVP,2025-04-26 04:00,86,301,,Late,Fall,,CVP,Fall,
+C250482CVP,2025-04-26 04:00,95,301,,Intermediate,Fall,,CVP,Spring,
+C250484CVP,2025-04-26 04:00,95,301,,Late,Fall,,CVP,Spring,
+C250483CVP,2025-04-26 04:00,100,301,,Early,Spring,Feather River,CVP,Spring,
+C250395SWP,2025-04-26 11:00,89,301,,Late,Fall,,SWP,Spring,
+C250485CVP,2025-04-26 12:00,102,301,,Late,Fall,,CVP,Spring,
+C250397SWP,2025-04-26 14:30,97,301,,Late,Fall,,SWP,Spring,
+C250401SWP,2025-04-26 14:30,87,301,,Late,Fall,,SWP,Spring,
+C250398SWP,2025-04-26 14:30,88,301,,Late,Fall,,SWP,Spring,
+C250396SWP,2025-04-26 14:30,119,301,,Early,Fall,,SWP,Spring,
+C250399SWP,2025-04-26 14:30,87,301,,Late,Fall,,SWP,Spring,
+C250403SWP,2025-04-26 14:30,85,301,,Late,Fall,,SWP,Fall,
+C250402SWP,2025-04-26 14:30,98,301,,Late,Fall,,SWP,Spring,
+C250400SWP,2025-04-26 14:30,84,301,,Late,Fall,,SWP,Fall,
+C250488CVP,2025-04-26 16:00,75,301,,Late,Fall,,CVP,Fall,
+C250487CVP,2025-04-26 16:00,94,301,,Early,Spring,Feather River,CVP,Spring,
+C250490CVP,2025-04-26 16:00,85,301,,Late,Fall,,CVP,Fall,
+C250486CVP,2025-04-26 16:00,84,301,,Late,Fall,,CVP,Fall,
+C250491CVP,2025-04-26 16:00,84,301,,Late,Fall,,CVP,Fall,
+C250492CVP,2025-04-27 02:00,82,302,,Early,Spring,Feather River,CVP,Fall,
+C250494CVP,2025-04-27 04:00,86,302,,Late,Fall,,CVP,Fall,
+C250493CVP,2025-04-27 04:00,90,302,,Late,Fall,,CVP,Spring,
+C250500CVP,2025-04-27 06:00,94,302,,Late,Fall,,CVP,Spring,
+C250497CVP,2025-04-27 06:00,86,302,,Late,Fall,,CVP,Fall,
+C250501CVP,2025-04-27 06:00,93,302,,Late,Fall,,CVP,Spring,
+C250498CVP,2025-04-27 06:00,90,302,,Late,Fall,,CVP,Spring,
+C250496CVP,2025-04-27 06:00,93,302,,Late,Fall,,CVP,Spring,
+C250499CVP,2025-04-27 06:00,94,302,,Late,Fall,,CVP,Spring,
+C250404SWP,2025-04-27 15:00,107,302,,Late,Fall,,SWP,Spring,
+C250489SWP,2025-04-27 16:30,101,302,,Late,Fall,,SWP,Spring,
+C250488SWP,2025-04-27 16:30,86,302,,Intermediate,Fall,,SWP,Fall,
+C250487SWP,2025-04-27 16:30,97,302,,Late,Fall,,SWP,Spring,
+C250502CVP,2025-04-27 18:00,81,302,,Late,Fall,,CVP,Fall,
+C250503CVP,2025-04-27 18:00,84,302,,Late,Fall,,CVP,Fall,
+C250506CVP,2025-04-27 20:00,80,302,,Late,Fall,,CVP,Fall,
+C250505CVP,2025-04-27 20:00,85,302,,Late,Fall,,CVP,Fall,
+C250504CVP,2025-04-27 20:00,83,302,,Late,Fall,,CVP,Fall,
+C250507CVP,2025-04-27 22:00,78,302,,Late,Fall,,CVP,Fall,
+C250508CVP,2025-04-27 22:00,89,302,,Late,Fall,,CVP,Spring,
+C250509CVP,2025-04-27 22:00,83,302,,Late,Fall,,CVP,Fall,
+C250511CVP,2025-04-28 02:00,79,303,,Intermediate,Fall,,CVP,Fall,
+C250510CVP,2025-04-28 02:00,77,303,,Intermediate,Fall,,CVP,Fall,
+C250512CVP,2025-04-28 02:00,89,303,,Intermediate,Fall,,CVP,Spring,
+C250516CVP,2025-04-28 04:00,88,303,,Late,Fall,,CVP,Spring,
+C250513CVP,2025-04-28 04:00,85,303,,Late,Fall,,CVP,Fall,
+C250522CVP,2025-04-28 04:00,83,303,,Late,Fall,,CVP,Fall,
+C250515CVP,2025-04-28 04:00,87,303,,Late,Fall,,CVP,Fall,
+C250514CVP,2025-04-28 04:00,93,303,,Late,Fall,,CVP,Spring,
+C250517CVP,2025-04-28 04:00,79,303,,Late,Fall,,CVP,Fall,
+C250521CVP,2025-04-28 04:00,86,303,,Late,Fall,,CVP,Fall,
+C250520CVP,2025-04-28 04:00,88,303,,Late,Fall,,CVP,Spring,
+C250519CVP,2025-04-28 04:00,84,303,,Late,Fall,,CVP,Fall,
+C250518CVP,2025-04-28 04:00,84,303,,Late,Fall,,CVP,Fall,
+C250526CVP,2025-04-28 06:00,88,303,,Late,Fall,,CVP,Spring,
+C250524CVP,2025-04-28 06:00,78,303,,Late,Fall,,CVP,Fall,
+C250527CVP,2025-04-28 06:00,95,303,,Late,Fall,,CVP,Spring,
+C250528CVP,2025-04-28 06:00,86,303,,Late,Fall,,CVP,Fall,
+C250531CVP,2025-04-28 06:00,90,303,,Late,Fall,,CVP,Spring,
+C250530CVP,2025-04-28 06:00,89,303,,Late,Fall,,CVP,Spring,
+C250534CVP,2025-04-28 06:00,89,303,,Late,Fall,,CVP,Spring,
+C250525CVP,2025-04-28 06:00,94,303,,Late,Fall,,CVP,Spring,
+C250533CVP,2025-04-28 06:00,83,303,,Late,Fall,,CVP,Fall,
+C250532CVP,2025-04-28 06:00,86,303,,Late,Fall,,CVP,Fall,
+C250535CVP,2025-04-28 06:00,81,303,,Late,Fall,,CVP,Fall,
+C250536CVP,2025-04-28 06:00,88,303,,Late,Fall,,CVP,Spring,
+C250786CVP,2025-05-11 00:00,210,,,Steelhead,Steelhead,,CVP,Winter,Fall / Late Fall
+C250490SWP,2025-04-28 13:00,83,303,,Late,Fall,,SWP,Fall,
+C250496SWP,2025-04-28 13:00,81,303,,Late,Fall,,SWP,Fall,
+C250491SWP,2025-04-28 13:00,84,303,,Late,Fall,,SWP,Fall,
+C250494SWP,2025-04-28 13:00,81,303,,Late,Fall,,SWP,Fall,
+C250495SWP,2025-04-28 13:00,88,303,,Late,Fall,,SWP,Spring,
+C250497SWP,2025-04-28 13:00,80,303,,Late,Fall,,SWP,Fall,
+C250493SWP,2025-04-28 13:00,90,303,,Late,Fall,,SWP,Spring,
+C250498SWP,2025-04-28 14:00,88,303,,Late,Fall,,SWP,Spring,
+C250499SWP,2025-04-28 14:00,90,303,,Late,Fall,,SWP,Spring,
+C250501SWP,2025-04-28 14:30,87,303,,Late,Fall,,SWP,Fall,
+C250504SWP,2025-04-28 14:30,90,303,,Late,Fall,,SWP,Spring,
+C250506SWP,2025-04-28 14:30,85,303,,Late,Fall,,SWP,Fall,
+C250507SWP,2025-04-28 14:30,86,303,,Late,Fall,,SWP,Fall,
+C250503SWP,2025-04-28 14:30,92,303,,Late,Fall,,SWP,Spring,
+C250500SWP,2025-04-28 14:30,83,303,,Late,Fall,,SWP,Fall,
+C250505SWP,2025-04-28 14:30,78,303,,Late,Fall,,SWP,Fall,
+C250508SWP,2025-04-28 14:30,92,303,,Late,Fall,,SWP,Spring,
+C250537CVP,2025-04-28 18:00,81,303,,Late,Fall,,CVP,Fall,
+C250538CVP,2025-04-28 22:00,85,303,,Late,Fall,,CVP,Fall,
+C250539CVP,2025-04-28 22:00,89,303,,Late,Fall,,CVP,Spring,
+C250544CVP,2025-04-29 04:00,88,304,,Late,Fall,,CVP,Spring,
+C250542CVP,2025-04-29 04:00,87,304,,Late,Fall,,CVP,Fall,
+C250541CVP,2025-04-29 04:00,83,304,,Late,Fall,,CVP,Fall,
+C250543CVP,2025-04-29 04:00,88,304,,Late,Fall,,CVP,Spring,
+C250540CVP,2025-04-29 04:00,80,304,,Late,Fall,,CVP,Fall,
+C250546CVP,2025-04-29 06:00,92,304,,Late,Fall,,CVP,Spring,
+C250545CVP,2025-04-29 06:00,85,304,,Late,Fall,,CVP,Fall,
+C250548CVP,2025-04-29 08:00,79,304,,Late,Fall,,CVP,Fall,
+C250547CVP,2025-04-29 08:00,88,304,,Late,Fall,,CVP,Spring,
+C250413SWP,2025-04-29 11:00,86,304,,Late,Fall,,SWP,Fall,
+C250412SWP,2025-04-29 11:00,79,304,,Late,Fall,,SWP,Fall,
+C250414SWP,2025-04-29 11:00,88,304,,Late,Fall,,SWP,Spring,
+C250411SWP,2025-04-29 11:00,85,304,,Late,Fall,,SWP,Fall,
+C250416SWP,2025-04-29 13:00,88,304,,Late,Fall,,SWP,Spring,
+C250415SWP,2025-04-29 13:00,73,304,,Late,Fall,,SWP,Fall,
+C250418SWP,2025-04-29 13:00,79,304,,Late,Fall,,SWP,Fall,
+C250417SWP,2025-04-29 13:00,84,304,,Late,Fall,,SWP,Fall,
+C250425SWP,2025-04-29 15:00,90,304,,Late,Fall,,SWP,Spring,
+C250419SWP,2025-04-29 15:00,88,304,,Late,Fall,,SWP,Spring,
+C250423SWP,2025-04-29 15:00,87,304,,Late,Fall,,SWP,Fall,
+C250426SWP,2025-04-29 15:00,100,304,,Late,Fall,,SWP,Spring,
+C250422SWP,2025-04-29 15:00,78,304,,Late,Fall,,SWP,Fall,
+C250420SWP,2025-04-29 15:00,85,304,,Late,Fall,,SWP,Fall,
+C250428SWP,2025-04-29 15:00,91,304,,Late,Fall,,SWP,Spring,
+C250421SWP,2025-04-29 15:00,75,304,,Late,Fall,,SWP,Fall,
+C250427SWP,2025-04-29 15:00,87,304,,Late,Fall,,SWP,Fall,
+C250424SWP,2025-04-29 15:00,79,304,,Late,Fall,,SWP,Fall,
+C250429SWP,2025-04-29 16:00,86,304,,Late,Fall,,SWP,Fall,
+C250432SWP,2025-04-29 16:30,87,304,,Late,Fall,,SWP,Fall,
+C250442SWP,2025-04-29 16:30,117,304,,Early,Spring,Feather River,SWP,Spring,
+C250447SWP,2025-04-29 16:30,84,304,,Late,Fall,,SWP,Fall,
+C250443SWP,2025-04-29 16:30,86,304,,Late,Fall,,SWP,Fall,
+C250436SWP,2025-04-29 16:30,87,304,,Late,Fall,,SWP,Fall,
+C250433SWP,2025-04-29 16:30,81,304,,Late,Fall,,SWP,Fall,
+C250440SWP,2025-04-29 16:30,74,304,,Late,Fall,,SWP,Fall,
+C250445SWP,2025-04-29 16:30,115,304,,Early,Spring,Feather River,SWP,Spring,
+C250435SWP,2025-04-29 16:30,91,304,,Late,Fall,,SWP,Spring,
+C250439SWP,2025-04-29 16:30,88,304,,Late,Fall,,SWP,Spring,
+C250438SWP,2025-04-29 16:30,86,304,,Late,Fall,,SWP,Fall,
+C250441SWP,2025-04-29 16:30,76,304,,Late,Fall,,SWP,Fall,
+C250437SWP,2025-04-29 16:30,86,304,,Late,Fall,,SWP,Fall,
+C250431SWP,2025-04-29 16:30,83,304,,Late,Fall,,SWP,Fall,
+C250430SWP,2025-04-29 16:30,72,304,,Late,Fall,,SWP,Fall,
+C250444SWP,2025-04-29 16:30,78,304,,Late,Fall,,SWP,Fall,
+C250446SWP,2025-04-29 16:30,86,304,,Late,Fall,,SWP,Fall,
+C250434SWP,2025-04-29 16:30,79,304,,Late,Fall,,SWP,Fall,
+C250549CVP,2025-04-29 18:00,83,304,,Late,Fall,,CVP,Fall,
+C250550CVP,2025-04-29 18:00,84,304,,Late,Fall,,CVP,Fall,
+C250552CVP,2025-04-29 22:00,87,304,,Late,Fall,,CVP,Fall,
+C250551CVP,2025-04-29 22:00,86,304,,Intermediate,Fall,,CVP,Fall,
+C250555CVP,2025-04-30 04:00,82,305,,Late,Fall,,CVP,Fall,
+C250557CVP,2025-04-30 04:00,94,305,,Intermediate,Fall,,CVP,Spring,
+C250558CVP,2025-04-30 04:00,96,305,,Late,Fall,,CVP,Spring,
+C250556CVP,2025-04-30 04:00,94,305,,Late,Fall,,CVP,Spring,
+C250554CVP,2025-04-30 04:00,81,305,,Late,Fall,,CVP,Fall,
+C250562CVP,2025-04-30 06:00,85,305,,Late,Fall,,CVP,Fall,
+C250559CVP,2025-04-30 06:00,83,305,,Late,Fall,,CVP,Fall,
+C250561CVP,2025-04-30 06:00,84,305,,Late,Fall,,CVP,Fall,
+C250560CVP,2025-04-30 06:00,81,305,,Late,Fall,,CVP,Fall,
+C250451SWP,2025-04-30 13:00,92,305,,Late,Fall,,SWP,Spring,
+C250449SWP,2025-04-30 13:00,86,305,,Late,Fall,,SWP,Fall,
+C250448SWP,2025-04-30 13:00,92,305,,Late,Fall,,SWP,Spring,
+C250452SWP,2025-04-30 13:00,83,305,,Late,Fall,,SWP,Fall,
+C250450SWP,2025-04-30 13:00,91,305,,Late,Fall,,SWP,Spring,
+C250453SWP,2025-04-30 17:00,93,305,,Late,Fall,,SWP,Spring,
+C250456SWP,2025-04-30 17:00,78,305,,Late,Fall,,SWP,Fall,
+C250455SWP,2025-04-30 17:00,91,305,,Late,Fall,,SWP,Spring,
+C250454SWP,2025-04-30 17:00,84,305,,Late,Fall,,SWP,Fall,
+C250465SWP,2025-04-30 17:30,79,305,,Late,Fall,,SWP,Fall,
+C250461SWP,2025-04-30 17:30,93,305,,Late,Fall,,SWP,Spring,
+C250460SWP,2025-04-30 17:30,79,305,,Late,Fall,,SWP,Fall,
+C250457SWP,2025-04-30 17:30,81,305,,Late,Fall,,SWP,Fall,
+C250464SWP,2025-04-30 17:30,90,305,,Late,Fall,,SWP,Spring,
+C250468SWP,2025-04-30 17:30,93,305,,Late,Fall,,SWP,Spring,
+C250458SWP,2025-04-30 17:30,86,305,,Late,Fall,,SWP,Fall,
+C250467SWP,2025-04-30 17:30,86,305,,Late,Fall,,SWP,Fall,
+C250469SWP,2025-04-30 17:30,82,305,,Late,Fall,,SWP,Fall,
+C250463SWP,2025-04-30 17:30,81,305,,Late,Fall,,SWP,Fall,
+C250459SWP,2025-04-30 17:30,86,305,,Late,Fall,,SWP,Fall,
+C250466SWP,2025-04-30 17:30,93,305,,Intermediate,Fall,,SWP,Spring,
+C250462SWP,2025-04-30 17:30,76,305,,Late,Fall,,SWP,Fall,
+C250565CVP,2025-04-30 22:00,81,305,,Late,Fall,,CVP,Fall,
+C250566CVP,2025-04-30 22:00,86,305,,Late,Fall,,CVP,Fall,
+C250564CVP,2025-04-30 22:00,83,305,,Late,Fall,,CVP,Fall,
+C250563CVP,2025-04-30 22:00,86,305,,Late,Fall,,CVP,Fall,
+C250567CVP,2025-04-30 23:59,91,305,,Late,Fall,,CVP,Spring,
+C250568CVP,2025-05-01 04:00,86,306,,Late,Fall,,CVP,Fall,
+C250570CVP,2025-05-01 06:00,89,306,,Late,Fall,,CVP,Spring,
+C250569CVP,2025-05-01 06:00,83,306,,Late,Fall,,CVP,Fall,
+C250571CVP,2025-05-01 08:00,90,306,,Late,Fall,,CVP,Spring,
+C250470SWP,2025-05-01 13:00,91,306,,Late,Fall,,SWP,Spring,
+C250473SWP,2025-05-01 13:00,90,306,,Late,Fall,,SWP,Spring,
+C250475SWP,2025-05-01 13:00,86,306,,Late,Fall,,SWP,Fall,
+C250478SWP,2025-05-01 13:00,94,306,,Late,Fall,,SWP,Spring,
+C250476SWP,2025-05-01 13:00,91,306,,Late,Fall,,SWP,Spring,
+C250477SWP,2025-05-01 13:00,87,306,,Late,Fall,,SWP,Fall,
+C250472SWP,2025-05-01 13:00,96,306,,Late,Fall,,SWP,Spring,
+C250471SWP,2025-05-01 13:00,88,306,,Late,Fall,,SWP,Fall,
+C250474SWP,2025-05-01 13:00,82,306,,Late,Fall,,SWP,Fall,
+C250480SWP,2025-05-01 15:00,88,306,,Late,Fall,,SWP,Fall,
+C250479SWP,2025-05-01 15:00,79,306,,Late,Fall,,SWP,Fall,
+C250485SWP,2025-05-01 16:30,87,306,,Late,Fall,,SWP,Fall,
+C250483SWP,2025-05-01 16:30,89,306,,Late,Fall,,SWP,Spring,
+C250484SWP,2025-05-01 16:30,93,306,,Late,Fall,,SWP,Spring,
+C250481SWP,2025-05-01 16:30,93,306,,Late,Fall,,SWP,Spring,
+C250482SWP,2025-05-01 16:30,88,306,,Late,Fall,,SWP,Fall,
+C250574CVP,2025-05-01 22:00,90,306,,Late,Fall,,CVP,Spring,
+C250573CVP,2025-05-01 22:00,81,306,,Late,Fall,,CVP,Fall,
+C250572CVP,2025-05-01 22:20,74,306,,Late,Fall,,CVP,Fall,
+C250575CVP,2025-05-02 02:00,83,307,,Late,Fall,,CVP,Fall,
+C250576CVP,2025-05-02 06:00,89,307,,Late,Fall,,CVP,Fall,
+C250579CVP,2025-05-02 16:00,78,307,,Late,Fall,,CVP,Fall,
+C250587CVP,2025-05-02 22:00,87,307,,Late,Fall,,CVP,Fall,
+C250593CVP,2025-05-02 22:00,91,307,,Late,Fall,,CVP,Spring,
+C250597CVP,2025-05-02 22:00,73,307,,Late,Fall,,CVP,Fall,
+C250586CVP,2025-05-02 22:00,89,307,,Intermediate,Fall,,CVP,Fall,
+C250588CVP,2025-05-02 22:00,88,307,,Late,Fall,,CVP,Fall,
+C250594CVP,2025-05-02 22:00,84,307,,Intermediate,Fall,,CVP,Fall,
+C250585CVP,2025-05-02 22:00,116,307,,Early,Fall,,CVP,Spring,
+C250582CVP,2025-05-02 22:00,90,307,,Late,Fall,,CVP,Spring,
+C250589CVP,2025-05-02 22:00,83,307,,Late,Fall,,CVP,Fall,
+C250598CVP,2025-05-02 23:59,93,307,,Late,Fall,,CVP,Spring,
+C250599CVP,2025-05-02 23:59,83,307,,Late,Fall,,CVP,Fall,
+C250600CVP,2025-05-03 06:00,93,308,,Late,Fall,,CVP,Spring,
+C250602CVP,2025-05-03 16:00,92,308,,Late,Fall,,CVP,Spring,
+C250601CVP,2025-05-03 16:00,89,308,,Late,Fall,,CVP,Fall,
+C250605CVP,2025-05-03 18:00,87,308,,Late,Fall,,CVP,Fall,
+C250614CVP,2025-05-03 22:00,87,308,,Late,Fall,,CVP,Fall,
+C250615CVP,2025-05-03 22:00,85,308,,Late,Fall,,CVP,Fall,
+C250612CVP,2025-05-03 22:00,92,308,,Late,Fall,,CVP,Spring,
+C250610CVP,2025-05-03 22:00,89,308,,Late,Fall,,CVP,Fall,
+C250609CVP,2025-05-03 22:00,92,308,,Late,Fall,,CVP,Spring,
+C250606CVP,2025-05-03 22:00,83,308,,Late,Fall,,CVP,Fall,
+C250611CVP,2025-05-03 22:00,91,308,,Late,Fall,,CVP,Spring,
+C250607CVP,2025-05-03 22:00,85,308,,Late,Fall,,CVP,Fall,
+C250613CVP,2025-05-03 22:00,88,308,,Late,Fall,,CVP,Fall,
+C250608CVP,2025-05-03 22:00,95,308,,Late,Fall,,CVP,Spring,
+C250622CVP,2025-05-03 23:59,86,308,,Late,Fall,,CVP,Fall,
+C250621CVP,2025-05-03 23:59,90,308,,Late,Fall,,CVP,Fall,
+C250626CVP,2025-05-03 23:59,99,308,,Late,Fall,,CVP,Spring,
+C250627CVP,2025-05-03 23:59,97,308,,Late,Fall,,CVP,Spring,
+C250624CVP,2025-05-03 23:59,88,308,,Late,Fall,,CVP,Fall,
+C250617CVP,2025-05-03 23:59,83,308,,Late,Fall,,CVP,Fall,
+C250619CVP,2025-05-03 23:59,90,308,,Late,Fall,,CVP,Fall,
+C250628CVP,2025-05-03 23:59,91,308,,Intermediate,Fall,,CVP,Spring,
+C250616CVP,2025-05-03 23:59,88,308,,Late,Fall,,CVP,Fall,
+C250623CVP,2025-05-03 23:59,91,308,,Late,Fall,,CVP,Spring,
+C250620CVP,2025-05-03 23:59,88,308,,Late,Fall,,CVP,Fall,
+C250625CVP,2025-05-03 23:59,85,308,,Late,Fall,,CVP,Fall,
+C250618CVP,2025-05-03 23:59,83,308,,Late,Fall,,CVP,Fall,
+C250629CVP,2025-05-04 02:00,136,309,,Early,Fall,,CVP,Spring,
+C250631CVP,2025-05-04 02:00,84,309,,Late,Fall,,CVP,Fall,
+C250633CVP,2025-05-04 02:00,92,309,,Late,Fall,,CVP,Spring,
+C250630CVP,2025-05-04 02:00,91,309,,Late,Fall,,CVP,Spring,
+C250634CVP,2025-05-04 02:00,84,309,,Late,Fall,,CVP,Fall,
+C250632CVP,2025-05-04 02:00,89,309,,Late,Fall,,CVP,Fall,
+C250638CVP,2025-05-04 08:00,77,309,,Late,Fall,,CVP,Fall,
+C250636CVP,2025-05-04 08:00,81,309,,Late,Fall,,CVP,Fall,
+C250637CVP,2025-05-04 08:00,79,309,,Late,Fall,,CVP,Fall,
+C250635CVP,2025-05-04 08:00,83,309,,Late,Fall,,CVP,Fall,
+C250639CVP,2025-05-04 10:00,96,309,,Late,Fall,,CVP,Spring,
+C250640CVP,2025-05-04 10:00,77,309,,Late,Fall,,CVP,Fall,
+C250641CVP,2025-05-04 12:00,84,309,,Late,Fall,,CVP,Fall,
+C250644CVP,2025-05-04 14:00,71,309,,Late,Fall,,CVP,Fall,
+C250645CVP,2025-05-04 14:00,82,309,,Late,Fall,,CVP,Fall,
+C250642CVP,2025-05-04 14:00,77,309,,Late,Fall,,CVP,Fall,
+C250646CVP,2025-05-04 14:00,83,309,,Late,Fall,,CVP,Fall,
+C250643CVP,2025-05-04 14:00,83,309,,Late,Fall,,CVP,Fall,
+C250649CVP,2025-05-04 16:00,86,309,,Late,Fall,,CVP,Fall,
+C250647CVP,2025-05-04 16:00,92,309,,Late,Fall,,CVP,Spring,
+C250650CVP,2025-05-04 16:00,81,309,,Late,Fall,,CVP,Fall,
+C250648CVP,2025-05-04 16:00,88,309,,Late,Fall,,CVP,Fall,
+C250651CVP,2025-05-04 20:00,84,309,,Late,Fall,,CVP,Fall,
+C250669CVP,2025-05-04 22:00,78,309,,Late,Fall,,CVP,Fall,
+C250677CVP,2025-05-04 22:00,88,309,,Late,Fall,,CVP,Fall,
+C250660CVP,2025-05-04 22:00,73,309,,Late,Fall,,CVP,Fall,
+C250672CVP,2025-05-04 22:00,81,309,,Late,Fall,,CVP,Fall,
+C250671CVP,2025-05-04 22:00,84,309,,Late,Fall,,CVP,Fall,
+C250652CVP,2025-05-04 22:00,86,309,,Late,Fall,,CVP,Fall,
+C250664CVP,2025-05-04 22:00,90,309,,Late,Fall,,CVP,Fall,
+C250662CVP,2025-05-04 22:00,82,309,,Late,Fall,,CVP,Fall,
+C250656CVP,2025-05-04 22:00,77,309,,Late,Fall,,CVP,Fall,
+C250673CVP,2025-05-04 22:00,82,309,,Late,Fall,,CVP,Fall,
+C250674CVP,2025-05-04 22:00,82,309,,Late,Fall,,CVP,Fall,
+C250668CVP,2025-05-04 22:00,82,309,,Late,Fall,,CVP,Fall,
+C250675CVP,2025-05-04 22:00,75,309,,Late,Fall,,CVP,Fall,
+C250653CVP,2025-05-04 22:00,80,309,,Late,Fall,,CVP,Fall,
+C250658CVP,2025-05-04 22:00,79,309,,Late,Fall,,CVP,Fall,
+C250676CVP,2025-05-04 22:00,84,309,,Late,Fall,,CVP,Fall,
+C250670CVP,2025-05-04 22:00,88,309,,Late,Fall,,CVP,Fall,
+C250665CVP,2025-05-04 22:00,84,309,,Late,Fall,,CVP,Fall,
+C250666CVP,2025-05-04 22:00,97,309,,Late,Fall,,CVP,Spring,
+C250655CVP,2025-05-04 22:00,84,309,,Late,Fall,,CVP,Fall,
+C250667CVP,2025-05-04 22:00,85,309,,Late,Fall,,CVP,Fall,
+C250659CVP,2025-05-04 22:00,77,309,,Late,Fall,,CVP,Fall,
+C250661CVP,2025-05-04 22:00,75,309,,Late,Fall,,CVP,Fall,
+C250654CVP,2025-05-04 22:00,103,309,,Late,Fall,,CVP,Spring,
+C250657CVP,2025-05-04 22:00,91,309,,Late,Fall,,CVP,Spring,
+C250682CVP,2025-05-04 23:59,94,309,,Late,Fall,,CVP,Spring,
+C250688CVP,2025-05-04 23:59,95,309,,Late,Fall,,CVP,Spring,
+C250689CVP,2025-05-04 23:59,87,309,,Late,Fall,,CVP,Fall,
+C250678CVP,2025-05-04 23:59,99,309,,Late,Fall,,CVP,Spring,
+C250680CVP,2025-05-04 23:59,92,309,,Late,Fall,,CVP,Spring,
+C250679CVP,2025-05-04 23:59,90,309,,Late,Fall,,CVP,Fall,
+C250687CVP,2025-05-04 23:59,88,309,,Late,Fall,,CVP,Fall,
+C250684CVP,2025-05-04 23:59,88,309,,Late,Fall,,CVP,Fall,
+C250681CVP,2025-05-04 23:59,92,309,,Late,Fall,,CVP,Spring,
+C250685CVP,2025-05-04 23:59,83,309,,Late,Fall,,CVP,Fall,
+C250683CVP,2025-05-04 23:59,94,309,,Late,Fall,,CVP,Spring,
+C250686CVP,2025-05-04 23:59,87,309,,Late,Fall,,CVP,Fall,
+C250692CVP,2025-05-05 02:00,96,310,,Late,Fall,,CVP,Spring,
+C250698CVP,2025-05-05 02:00,95,310,,Late,Fall,,CVP,Spring,
+C250691CVP,2025-05-05 02:00,85,310,,Late,Fall,,CVP,Fall,
+C250695CVP,2025-05-05 02:00,86,310,,Late,Fall,,CVP,Fall,
+C250697CVP,2025-05-05 02:00,93,310,,Late,Fall,,CVP,Spring,
+C250699CVP,2025-05-05 02:00,88,310,,Late,Fall,,CVP,Fall,
+C250694CVP,2025-05-05 02:00,95,310,,Late,Fall,,CVP,Spring,
+C250693CVP,2025-05-05 02:00,97,310,,Late,Fall,,CVP,Spring,
+C250701CVP,2025-05-05 02:00,85,310,,Late,Fall,,CVP,Fall,
+C250696CVP,2025-05-05 02:00,94,310,,Late,Fall,,CVP,Spring,
+C250703CVP,2025-05-05 02:00,92,310,,Late,Fall,,CVP,Spring,
+C250690CVP,2025-05-05 02:00,87,310,,Late,Fall,,CVP,Fall,
+C250700CVP,2025-05-05 02:00,91,310,,Late,Fall,,CVP,Fall,
+C250704CVP,2025-05-05 04:00,86,310,,Late,Fall,,CVP,Fall,
+C250705CVP,2025-05-05 04:00,88,310,,Late,Fall,,CVP,Fall,
+C250707CVP,2025-05-05 04:00,87,310,,Late,Fall,,CVP,Fall,
+C250706CVP,2025-05-05 04:00,96,310,,Late,Fall,,CVP,Spring,
+C250709CVP,2025-05-05 06:00,94,310,,Late,Fall,,CVP,Spring,
+C250712CVP,2025-05-05 06:00,92,310,,Late,Fall,,CVP,Spring,
+C250708CVP,2025-05-05 06:00,81,310,,Late,Fall,,CVP,Fall,
+C250710CVP,2025-05-05 06:00,86,310,,Late,Fall,,CVP,Fall,
+C250711CVP,2025-05-05 06:00,90,310,,Late,Fall,,CVP,Fall,
+C250713CVP,2025-05-05 08:00,78,310,,Late,Fall,,CVP,Fall,
+C250495CVP,2025-04-27 06:00,84,302,,Late,Fall,,CVP,Fall,
+C250523CVP,2025-04-28 06:00,91,303,,Late,Fall,,CVP,Spring,
+C250510SWP,2025-04-28 14:30,83,303,,Late,Fall,,SWP,Fall,
+C250502SWP,2025-04-28 14:30,80,303,,Late,Fall,,SWP,Fall,
+C250509SWP,2025-04-28 14:30,82,303,,Late,Fall,,SWP,Fall,
+C250553CVP,2025-04-29 22:00,79,304,,Late,Fall,,CVP,Fall,
+C250511SWP,2025-05-02 09:00,86,307,,Late,Fall,,SWP,Fall,
+C250512SWP,2025-05-02 09:00,86,307,,Late,Fall,,SWP,Fall,
+C250513SWP,2025-05-02 13:00,82,307,,Late,Fall,,SWP,Fall,
+C250514SWP,2025-05-02 15:00,89,307,,Late,Fall,,SWP,Fall,
+C250515SWP,2025-05-02 16:00,83,307,,Late,Fall,,SWP,Fall,
+C250578CVP,2025-05-02 16:00,79,307,,Late,Fall,,CVP,Fall,
+C250577CVP,2025-05-02 16:00,86,307,,Intermediate,Fall,,CVP,Fall,
+C250528SWP,2025-05-02 16:30,87,307,,Late,Fall,,SWP,Fall,
+C250521SWP,2025-05-02 16:30,91,307,,Late,Fall,,SWP,Spring,
+C250520SWP,2025-05-02 16:30,86,307,,Late,Fall,,SWP,Fall,
+C250518SWP,2025-05-02 16:30,83,307,,Late,Fall,,SWP,Fall,
+C250524SWP,2025-05-02 16:30,90,307,,Late,Fall,,SWP,Spring,
+C250522SWP,2025-05-02 16:30,93,307,,Late,Fall,,SWP,Spring,
+C250526SWP,2025-05-02 16:30,88,307,,Late,Fall,,SWP,Fall,
+C250527SWP,2025-05-02 16:30,81,307,,Late,Fall,,SWP,Fall,
+C250516SWP,2025-05-02 16:30,87,307,,Late,Fall,,SWP,Fall,
+C250529SWP,2025-05-02 16:30,77,307,,Late,Fall,,SWP,Fall,
+C250517SWP,2025-05-02 16:30,121,307,,Early,Spring,Feather River,SWP,Spring,
+C250519SWP,2025-05-02 16:30,85,307,,Late,Fall,,SWP,Fall,
+C250525SWP,2025-05-02 16:30,83,307,,Late,Fall,,SWP,Fall,
+C250523SWP,2025-05-02 16:30,78,307,,Late,Fall,,SWP,Fall,
+C250580CVP,2025-05-02 18:00,87,307,,Late,Fall,,CVP,Fall,
+C250581CVP,2025-05-02 20:00,89,307,,Late,Fall,,CVP,Fall,
+C250596CVP,2025-05-02 22:00,85,307,,Late,Fall,,CVP,Fall,
+C250591CVP,2025-05-02 22:00,80,307,,Late,Fall,,CVP,Fall,
+C250590CVP,2025-05-02 22:00,86,307,,Late,Fall,,CVP,Fall,
+C250584CVP,2025-05-02 22:00,87,307,,Late,Fall,,CVP,Fall,
+C250583CVP,2025-05-02 22:00,83,307,,Late,Fall,,CVP,Fall,
+C250530SWP,2025-05-03 15:00,79,308,,Late,Fall,,SWP,Fall,
+C250603CVP,2025-05-03 16:00,88,308,,Late,Fall,,CVP,Fall,
+C250604CVP,2025-05-03 16:00,77,308,,Late,Fall,,CVP,Fall,
+C250534SWP,2025-05-05 13:00,85,310,,Late,Fall,,SWP,Fall,
+C250535SWP,2025-05-05 13:00,82,310,,Late,Fall,,SWP,Fall,
+C250532SWP,2025-05-05 13:00,89,310,,Intermediate,Fall,,SWP,Fall,
+C250533SWP,2025-05-05 13:00,88,310,,Late,Fall,,SWP,Fall,
+C250714CVP,2025-05-05 16:00,93,310,,Late,Fall,,CVP,Spring,
+C250718CVP,2025-05-05 18:00,101,310,,Late,Fall,,CVP,Spring,
+C250715CVP,2025-05-05 18:00,81,310,,Late,Fall,,CVP,Fall,
+C250717CVP,2025-05-05 18:00,93,310,,Late,Fall,,CVP,Spring,
+C250719CVP,2025-05-05 18:00,81,310,,Late,Fall,,CVP,Fall,
+C250716CVP,2025-05-05 18:00,83,310,,Late,Fall,,CVP,Fall,
+C250725CVP,2025-05-05 20:00,88,310,,Late,Fall,,CVP,Fall,
+C250724CVP,2025-05-05 20:00,93,310,,Late,Fall,,CVP,Spring,
+C250723CVP,2025-05-05 20:00,91,310,,Late,Fall,,CVP,Fall,
+C250721CVP,2025-05-05 20:00,89,310,,Late,Fall,,CVP,Fall,
+C250722CVP,2025-05-05 20:00,84,310,,Late,Fall,,CVP,Fall,
+C250727CVP,2025-05-05 22:00,84,310,,Late,Fall,,CVP,Fall,
+C250730CVP,2025-05-05 22:00,90,310,,Late,Fall,,CVP,Fall,
+C250733CVP,2025-05-05 22:00,84,310,,Late,Fall,,CVP,Fall,
+C250726CVP,2025-05-05 22:00,113,310,,Late,Fall,,CVP,Spring,
+C250731CVP,2025-05-05 22:00,98,310,,Late,Fall,,CVP,Spring,
+C250732CVP,2025-05-05 22:00,85,310,,Late,Fall,,CVP,Fall,
+C250728CVP,2025-05-05 22:00,84,310,,Late,Fall,,CVP,Fall,
+C250729CVP,2025-05-05 22:00,87,310,,Late,Fall,,CVP,Fall,
+C250734CVP,2025-05-05 23:59,82,310,,Late,Fall,,CVP,Fall,
+C250735CVP,2025-05-06 02:00,79,311,,Late,Fall,,CVP,Fall,
+C250736CVP,2025-05-06 02:00,86,311,,Late,Fall,,CVP,Fall,
+C250738CVP,2025-05-06 02:00,95,311,,Late,Fall,,CVP,Spring,
+C250737CVP,2025-05-06 02:00,89,311,,Late,Fall,,CVP,Fall,
+C250739CVP,2025-05-06 02:00,98,311,,Late,Fall,,CVP,Spring,
+C250747CVP,2025-05-06 04:00,85,311,,Late,Fall,,CVP,Fall,
+C250740CVP,2025-05-06 04:00,76,311,,Late,Fall,,CVP,Fall,
+C250750CVP,2025-05-06 04:00,103,311,,Late,Fall,,CVP,Spring,
+C250741CVP,2025-05-06 04:00,77,311,,Late,Fall,,CVP,Fall,
+C250745CVP,2025-05-06 04:00,85,311,,Late,Fall,,CVP,Fall,
+C250746CVP,2025-05-06 04:00,85,311,,Late,Fall,,CVP,Fall,
+C250742CVP,2025-05-06 04:00,79,311,,Late,Fall,,CVP,Fall,
+C250749CVP,2025-05-06 04:00,89,311,,Late,Fall,,CVP,Fall,
+C250744CVP,2025-05-06 04:00,85,311,,Late,Fall,,CVP,Fall,
+C250743CVP,2025-05-06 04:00,82,311,,Late,Fall,,CVP,Fall,
+C250748CVP,2025-05-06 04:00,88,311,,Late,Fall,,CVP,Fall,
+C250752CVP,2025-05-06 06:00,86,311,,Late,Fall,,CVP,Fall,
+C250751CVP,2025-05-06 06:00,84,311,,Late,Fall,,CVP,Fall,
+C250753CVP,2025-05-06 08:00,91,311,,Late,Fall,,CVP,Fall,
+C250754CVP,2025-05-06 14:00,81,311,,Late,Fall,,CVP,Fall,
+C250755CVP,2025-05-06 18:00,94,311,,Late,Fall,,CVP,Spring,
+C250758CVP,2025-05-06 18:00,88,311,,Late,Fall,,CVP,Fall,
+C250764CVP,2025-05-06 18:00,84,311,,Late,Fall,,CVP,Fall,
+C250759CVP,2025-05-06 18:00,94,311,,Late,Fall,,CVP,Spring,
+C250756CVP,2025-05-06 18:00,81,311,,Late,Fall,,CVP,Fall,
+C250762CVP,2025-05-06 18:00,92,311,,Late,Fall,,CVP,Spring,
+C250760CVP,2025-05-06 18:00,79,311,,Late,Fall,,CVP,Fall,
+C250757CVP,2025-05-06 18:00,86,311,,Late,Fall,,CVP,Fall,
+C250761CVP,2025-05-06 18:00,91,311,,Intermediate,Fall,,CVP,Fall,
+C250763CVP,2025-05-06 18:00,95,311,,Late,Fall,,CVP,Spring,
+C250766CVP,2025-05-06 22:00,85,311,,Late,Fall,,CVP,Fall,
+C250768CVP,2025-05-06 22:00,77,311,,Late,Fall,,CVP,Fall,
+C250767CVP,2025-05-06 22:00,81,311,,Late,Fall,,CVP,Fall,
+C250765CVP,2025-05-06 22:00,77,311,,Late,Fall,,CVP,Fall,
+C250769CVP,2025-05-06 23:59,84,311,,Late,Fall,,CVP,Fall,
+C250770CVP,2025-05-07 04:00,93,312,,Late,Fall,,CVP,Spring,
+C250771CVP,2025-05-07 08:00,85,312,,Late,Fall,,CVP,Fall,
+C250772CVP,2025-05-07 14:00,92,312,,Late,Fall,,CVP,Fall,
+C250773CVP,2025-05-08 04:00,93,313,,Late,Fall,,CVP,Fall,
+C250776CVP,2025-05-08 08:00,81,313,,Late,Fall,,CVP,Fall,
+C250777CVP,2025-05-08 23:59,87,313,,Late,Fall,,CVP,Fall,
+C250778CVP,2025-05-09 02:00,84,314,,Late,Fall,,CVP,Fall,
+C250779CVP,2025-05-09 06:00,86,314,,Late,Fall,,CVP,Fall,
+C250780CVP,2025-05-09 23:59,84,314,,Late,Fall,,CVP,Fall,
+C250781CVP,2025-05-10 04:00,85,315,,Late,Fall,,CVP,Fall,
+C250536SWP,2025-05-10 09:00,87,315,,Late,Fall,,SWP,Fall,
+C250540SWP,2025-05-10 15:30,93,315,,Late,Fall,,SWP,Fall,
+C250541SWP,2025-05-10 15:30,84,315,,Late,Fall,,SWP,Fall,
+C250538SWP,2025-05-10 15:30,91,315,,Late,Fall,,SWP,Fall,
+C250539SWP,2025-05-10 15:30,98,315,,Late,Fall,,SWP,Spring,
+C250543SWP,2025-05-10 15:30,85,315,,Late,Fall,,SWP,Fall,
+C250537SWP,2025-05-10 15:30,97,315,,Late,Fall,,SWP,Spring,
+C250542SWP,2025-05-10 15:30,86,315,,Late,Fall,,SWP,Fall,
+C250782CVP,2025-05-10 16:00,92,315,,Late,Fall,,CVP,Fall,
+C250783CVP,2025-05-10 22:00,97,315,,Late,Fall,,CVP,Spring,
+C250784CVP,2025-05-10 23:59,88,315,,Late,Fall,,CVP,Fall,
+C250785CVP,2025-05-11 02:00,87,316,,Late,Fall,,CVP,Fall,
+C250787CVP,2025-05-11 04:00,76,316,,Late,Fall,,CVP,Fall,
+C250788CVP,2025-05-11 06:00,79,316,,Late,Fall,,CVP,Fall,
+C250789CVP,2025-05-11 14:00,78,316,,Late,Fall,,CVP,Fall,
+C250544SWP,2025-05-11 16:00,84,316,,Late,Fall,,SWP,Fall,
+C250790CVP,2025-05-11 16:00,83,316,,Late,Fall,,CVP,Fall,
+C250791CVP,2025-05-11 16:00,80,316,,Late,Fall,,CVP,Fall,
+C250792CVP,2025-05-11 16:00,97,316,,Late,Fall,,CVP,Spring,
+C250794CVP,2025-05-11 16:00,86,316,,Late,Fall,,CVP,Fall,
+C250793CVP,2025-05-11 16:00,91,316,,Late,Fall,,CVP,Fall,
+C250545SWP,2025-05-11 16:30,90,316,,Late,Fall,,SWP,Fall,
+C250555SWP,2025-05-11 16:30,85,316,,Late,Fall,,SWP,Fall,
+C250546SWP,2025-05-11 16:30,89,316,,Late,Fall,,SWP,Fall,
+C250548SWP,2025-05-11 16:30,85,316,,Late,Fall,,SWP,Fall,
+C250547SWP,2025-05-11 16:30,82,316,,Late,Fall,,SWP,Fall,
+C250550SWP,2025-05-11 16:30,83,316,,Late,Fall,,SWP,Fall,
+C250553SWP,2025-05-11 16:30,84,316,,Late,Fall,,SWP,Fall,
+C250551SWP,2025-05-11 16:30,91,316,,Late,Fall,,SWP,Fall,
+C250552SWP,2025-05-11 16:30,80,316,,Late,Fall,,SWP,Fall,
+C250549SWP,2025-05-11 16:30,84,316,,Late,Fall,,SWP,Fall,
+C250556SWP,2025-05-11 16:30,91,316,,Late,Fall,,SWP,Fall,
+C250554SWP,2025-05-11 16:30,82,316,,Intermediate,Fall,,SWP,Fall,
+C250795CVP,2025-05-11 20:00,81,316,,Late,Fall,,CVP,Fall,
+C250796CVP,2025-05-11 20:00,90,316,,Late,Fall,,CVP,Fall,
+C250797CVP,2025-05-11 20:00,87,316,,Late,Fall,,CVP,Fall,
+C250800CVP,2025-05-11 22:00,84,316,,Late,Fall,,CVP,Fall,
+C250799CVP,2025-05-11 22:00,79,316,,Late,Fall,,CVP,Fall,
+C250798CVP,2025-05-11 22:00,91,316,,Late,Fall,,CVP,Fall,
+C250803CVP,2025-05-11 22:00,79,316,,Late,Fall,,CVP,Fall,
+C250801CVP,2025-05-11 22:00,86,316,,Late,Fall,,CVP,Fall,
+C250804CVP,2025-05-11 23:59,85,316,,Late,Fall,,CVP,Fall,
+C250805CVP,2025-05-12 04:00,87,317,,Late,Fall,,CVP,Fall,
+C250813CVP,2025-05-12 06:00,94,317,,Late,Fall,,CVP,Fall,
+C250809CVP,2025-05-12 06:00,82,317,,Late,Fall,,CVP,Fall,
+C250810CVP,2025-05-12 06:00,85,317,,Late,Fall,,CVP,Fall,
+C250811CVP,2025-05-12 06:00,81,317,,Late,Fall,,CVP,Fall,
+C250807CVP,2025-05-12 06:00,87,317,,Late,Fall,,CVP,Fall,
+C250806CVP,2025-05-12 06:00,86,317,,Late,Fall,,CVP,Fall,
+C250812CVP,2025-05-12 06:00,94,317,,Late,Fall,,CVP,Fall,
+C250720CVP,2025-05-05 18:00,78,310,,Late,Fall,,CVP,Fall,
+C250808CVP,2025-05-12 06:00,77,317,,Late,Fall,,CVP,Fall,
+C250557SWP,2025-05-12 15:00,92,317,,Late,Fall,,SWP,Fall,
+C250558SWP,2025-05-12 15:00,88,317,,Late,Fall,,SWP,Fall,
+C250559SWP,2025-05-12 15:00,89,317,,Late,Fall,,SWP,Fall,
+C250733SWP,2025-05-12 15:30,89,317,,Late,Fall,,SWP,Fall,
+C250748SWP,2025-05-12 15:30,84,317,,Late,Fall,,SWP,Fall,
+C250739SWP,2025-05-12 15:30,89,317,,Late,Fall,,SWP,Fall,
+C250566SWP,2025-05-12 15:30,91,317,,Late,Fall,,SWP,Fall,
+C250749SWP,2025-05-12 15:30,86,317,,Late,Fall,,SWP,Fall,
+C250567SWP,2025-05-12 15:30,85,317,,Late,Fall,,SWP,Fall,
+C250731SWP,2025-05-12 15:30,92,317,,Late,Fall,,SWP,Fall,
+C250560SWP,2025-05-12 15:30,92,317,,Late,Fall,,SWP,Fall,
+C250744SWP,2025-05-12 15:30,81,317,,Late,Fall,,SWP,Fall,
+C250732SWP,2025-05-12 15:30,85,317,,Late,Fall,,SWP,Fall,
+C250730SWP,2025-05-12 15:30,98,317,,Late,Fall,,SWP,Spring,
+C250750SWP,2025-05-12 15:30,88,317,,Late,Fall,,SWP,Fall,
+C250737SWP,2025-05-12 15:30,88,317,,Late,Fall,,SWP,Fall,
+C250735SWP,2025-05-12 15:30,85,317,,Late,Fall,,SWP,Fall,
+C250563SWP,2025-05-12 15:30,83,317,,Late,Fall,,SWP,Fall,
+C250738SWP,2025-05-12 15:30,92,317,,Late,Fall,,SWP,Fall,
+C250745SWP,2025-05-12 15:30,83,317,,Late,Fall,,SWP,Fall,
+C250743SWP,2025-05-12 15:30,77,317,,Late,Fall,,SWP,Fall,
+C250565SWP,2025-05-12 15:30,86,317,,Late,Fall,,SWP,Fall,
+C250746SWP,2025-05-12 15:30,77,317,,Late,Fall,,SWP,Fall,
+C250736SWP,2025-05-12 15:30,101,317,,Late,Fall,,SWP,Spring,
+C250742SWP,2025-05-12 15:30,79,317,,Late,Fall,,SWP,Fall,
+C250561SWP,2025-05-12 15:30,80,317,,Late,Fall,,SWP,Fall,
+C250741SWP,2025-05-12 15:30,85,317,,Late,Fall,,SWP,Fall,
+C250564SWP,2025-05-12 15:30,86,317,,Late,Fall,,SWP,Fall,
+C250751SWP,2025-05-12 15:30,82,317,,Late,Fall,,SWP,Fall,
+C250747SWP,2025-05-12 15:30,90,317,,Late,Fall,,SWP,Fall,
+C250734SWP,2025-05-12 15:30,87,317,,Late,Fall,,SWP,Fall,
+C250562SWP,2025-05-12 15:30,90,317,,Late,Fall,,SWP,Fall,
+C250740SWP,2025-05-12 15:30,80,317,,Late,Fall,,SWP,Fall,
+C250814CVP,2025-05-12 16:00,82,317,,Late,Fall,,CVP,Fall,
+C250815CVP,2025-05-12 22:00,88,317,,Late,Fall,,CVP,Fall,
+C250775SWP,2025-05-13 14:30,92,318,,Late,Fall,,SWP,Fall,
+C250770SWP,2025-05-13 14:30,89,318,,Late,Fall,,SWP,Fall,
+C250785SWP,2025-05-13 14:30,84,318,,Late,Late Fall,,SWP,Fall,
+C250773SWP,2025-05-13 14:30,92,318,,Late,Fall,,SWP,Fall,
+C250764SWP,2025-05-13 14:30,88,318,,Late,Fall,,SWP,Fall,
+C250782SWP,2025-05-13 14:30,91,318,,Intermediate,Fall,,SWP,Fall,
+C250774SWP,2025-05-13 14:30,86,318,,Late,Fall,,SWP,Fall,
+C250765SWP,2025-05-13 14:30,79,318,,Late,Fall,,SWP,Fall,
+C250761SWP,2025-05-13 14:30,82,318,,Late,Fall,,SWP,Fall,
+C250760SWP,2025-05-13 14:30,88,318,,Late,Fall,,SWP,Fall,
+C250772SWP,2025-05-13 14:30,100,318,,Late,Fall,,SWP,Spring,
+C250763SWP,2025-05-13 14:30,92,318,,Late,Fall,,SWP,Fall,
+C250758SWP,2025-05-13 14:30,90,318,,Late,Fall,,SWP,Fall,
+C250781SWP,2025-05-13 14:30,81,318,,Late,Fall,,SWP,Fall,
+C250755SWP,2025-05-13 14:30,82,318,,Late,Fall,,SWP,Fall,
+C250780SWP,2025-05-13 14:30,75,318,,Late,Fall,,SWP,Fall,
+C250778SWP,2025-05-13 14:30,82,318,,Late,Fall,,SWP,Fall,
+C250753SWP,2025-05-13 14:30,86,318,,Late,Fall,,SWP,Fall,
+C250784SWP,2025-05-13 14:30,84,318,,Late,Fall,,SWP,Fall,
+C250776SWP,2025-05-13 14:30,95,318,,Late,Fall,,SWP,Fall,
+C250759SWP,2025-05-13 14:30,89,318,,Late,Fall,,SWP,Fall,
+C250786SWP,2025-05-13 14:30,82,318,,Late,Fall,,SWP,Fall,
+C250762SWP,2025-05-13 14:30,115,318,,Late,Fall,,SWP,Spring,
+C250752SWP,2025-05-13 14:30,75,318,,Late,Fall,,SWP,Fall,
+C250768SWP,2025-05-13 14:30,89,318,,Late,Fall,,SWP,Fall,
+C250767SWP,2025-05-13 14:30,99,318,,Late,Fall,,SWP,Spring,
+C250783SWP,2025-05-13 14:30,88,318,,Late,Fall,,SWP,Fall,
+C250771SWP,2025-05-13 14:30,93,318,,Late,Fall,,SWP,Fall,
+C250756SWP,2025-05-13 14:30,83,318,,Late,Fall,,SWP,Fall,
+C250777SWP,2025-05-13 14:30,90,318,,Late,Fall,,SWP,Fall,
+C250779SWP,2025-05-13 14:30,84,318,,Late,Fall,,SWP,Fall,
+C250766SWP,2025-05-13 14:30,79,318,,Late,Fall,,SWP,Fall,
+C250757SWP,2025-05-13 14:30,81,318,,Late,Fall,,SWP,Fall,
+C250769SWP,2025-05-13 14:30,94,318,,Late,Fall,,SWP,Fall,
+C250817CVP,2025-05-14 04:00,87,319,,Late,Fall,,CVP,Fall,
+C250818CVP,2025-05-14 06:00,86,319,,Late,Fall,,CVP,Fall,
+C250791SWP,2025-05-14 16:30,90,319,,Late,Fall,,SWP,Fall,
+C250804SWP,2025-05-14 16:30,74,319,,Late,Fall,,SWP,Fall,
+C250793SWP,2025-05-14 16:30,81,319,,Late,Fall,,SWP,Fall,
+C250805SWP,2025-05-14 16:30,99,319,,Late,Fall,,SWP,Spring,
+C250790SWP,2025-05-14 16:30,78,319,,Late,Fall,,SWP,Fall,
+C250801SWP,2025-05-14 16:30,89,319,,Late,Fall,,SWP,Fall,
+C250795SWP,2025-05-14 16:30,85,319,,Late,Fall,,SWP,Fall,
+C250792SWP,2025-05-14 16:30,84,319,,Late,Fall,,SWP,Fall,
+C250799SWP,2025-05-14 16:30,80,319,,Intermediate,Fall,,SWP,Fall,
+C250797SWP,2025-05-14 16:30,88,319,,Late,Fall,,SWP,Fall,
+C250798SWP,2025-05-14 16:30,90,319,,Late,Fall,,SWP,Fall,
+C250787SWP,2025-05-14 16:30,80,319,,Late,Fall,,SWP,Fall,
+C250794SWP,2025-05-14 16:30,85,319,,Late,Fall,,SWP,Fall,
+C250788SWP,2025-05-14 16:30,92,319,,Late,Fall,,SWP,Fall,
+C250802SWP,2025-05-14 16:30,93,319,,Late,Fall,,SWP,Fall,
+C250803SWP,2025-05-14 16:30,78,319,,Late,Fall,,SWP,Fall,
+C250800SWP,2025-05-14 16:30,84,319,,Late,Fall,,SWP,Fall,
+C250789SWP,2025-05-14 16:30,92,319,,Late,Fall,,SWP,Fall,
+C250796SWP,2025-05-14 16:30,90,319,,Late,Fall,,SWP,Fall,
+C250819CVP,2025-05-14 22:00,83,319,,Late,Fall,,CVP,Fall,
+C250820CVP,2025-05-15 04:00,83,320,,Late,Fall,,CVP,Fall,
+C250821CVP,2025-05-15 06:00,81,320,,Late,Fall,,CVP,Fall,
+C250822CVP,2025-05-15 08:00,74,320,,Late,Fall,,CVP,Fall,
+C250823CVP,2025-05-15 16:00,95,320,,Late,Fall,,CVP,Fall,
+C250569SWP,2025-05-15 16:30,74,320,,Late,Fall,,SWP,Fall,
+C250570SWP,2025-05-15 16:30,87,320,,Late,Fall,,SWP,Fall,
+C250568SWP,2025-05-15 16:30,89,320,,Intermediate,Fall,,SWP,Fall,
+C250824CVP,2025-05-15 20:00,91,320,,Late,Fall,,CVP,Fall,
+C250812SWP,2025-05-16 16:30,103,321,,Late,Fall,,SWP,Spring,
+C250813SWP,2025-05-16 16:30,95,321,,Late,Fall,,SWP,Fall,
+C250809SWP,2025-05-16 16:30,88,321,,Late,Fall,,SWP,Fall,
+C250816SWP,2025-05-16 16:30,96,321,,Late,Fall,,SWP,Fall,
+C250810SWP,2025-05-16 16:30,87,321,,Late,Fall,,SWP,Fall,
+C250811SWP,2025-05-16 16:30,79,321,,Intermediate,Fall,,SWP,Fall,
+C250807SWP,2025-05-16 16:30,92,321,,Intermediate,Fall,,SWP,Fall,
+C250817SWP,2025-05-16 16:30,90,321,,Late,Fall,,SWP,Fall,
+C250815SWP,2025-05-16 16:30,84,321,,Late,Fall,,SWP,Fall,
+C250808SWP,2025-05-16 16:30,87,321,,Late,Fall,,SWP,Fall,
+C250814SWP,2025-05-16 16:30,89,321,,Intermediate,Fall,,SWP,Fall,
+C250806SWP,2025-05-16 16:30,93,321,,Late,Fall,,SWP,Fall,
+C250826CVP,2025-05-16 18:00,84,321,,Late,Fall,,CVP,Fall,
+C250827CVP,2025-05-16 22:00,82,321,,Late,Fall,,CVP,Fall,
+C250828CVP,2025-05-16 22:00,109,321,,Late,Fall,,CVP,Spring,
+C250829CVP,2025-05-17 16:00,83,322,,Late,Fall,,CVP,Fall,
+C250818SWP,2025-05-17 16:30,89,322,,Late,Fall,,SWP,Fall,
+C250820SWP,2025-05-17 16:30,92,322,,Late,Fall,,SWP,Fall,
+C250819SWP,2025-05-17 16:30,87,322,,Late,Fall,,SWP,Fall,
+C250835CVP,2025-05-17 22:00,95,322,,Late,Fall,,CVP,Fall,
+C250838CVP,2025-05-17 22:00,87,322,,Late,Fall,,CVP,Fall,
+C250834CVP,2025-05-17 22:00,80,322,,Late,Fall,,CVP,Fall,
+C250836CVP,2025-05-17 22:00,81,322,,Late,Fall,,CVP,Fall,
+C250830CVP,2025-05-17 22:00,90,322,,Late,Fall,,CVP,Fall,
+C250837CVP,2025-05-17 22:00,83,322,,Late,Fall,,CVP,Fall,
+C250831CVP,2025-05-17 22:00,85,322,,Late,Fall,,CVP,Fall,
+C250832CVP,2025-05-17 22:00,87,322,,Late,Fall,,CVP,Fall,
+C250839CVP,2025-05-17 23:59,88,322,,Late,Fall,,CVP,Fall,
+C250840CVP,2025-05-18 08:00,85,323,,Late,Fall,,CVP,Fall,
+C250842CVP,2025-05-18 12:00,90,323,,Late,Fall,,CVP,Fall,
+C250821SWP,2025-05-18 16:30,95,323,,Late,Fall,,SWP,Fall,
+C250822SWP,2025-05-18 16:30,88,323,,Late,Fall,,SWP,Fall,
+C250843CVP,2025-05-18 22:00,92,323,,Late,Fall,,CVP,Fall,
+C250844CVP,2025-05-19 06:00,84,324,,Late,Fall,,CVP,Fall,
+C250845CVP,2025-05-19 08:00,83,324,,Late,Fall,,CVP,Fall,
+C250846CVP,2025-05-19 10:00,91,324,,Late,Fall,,CVP,Fall,
