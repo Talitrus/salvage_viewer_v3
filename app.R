@@ -477,7 +477,7 @@ ui <- fluidPage(
     ),
     fluid = TRUE
   ),
-  p("Last updated: November 12, 2026. This visualization tool may not be updated in a timely manner and may not include the latest information or individuals that don't have assignments yet. Please contact Melinda Baerwald if you have questions regarding the interpretation of this data: Melinda.Baerwald@water.ca.gov")
+  p("Last updated: December 11, 2026. This visualization tool may not be updated in a timely manner and may not include the latest information or individuals that don't have assignments yet. Please contact Melinda Baerwald if you have questions regarding the interpretation of this data: Melinda.Baerwald@water.ca.gov")
 )
 
 # Define server logic
